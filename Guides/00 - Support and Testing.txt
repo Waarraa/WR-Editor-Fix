@@ -1,0 +1,258 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     SUPPORT AND TESTING                                                    ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    What is supported, and what was really tested.
+
+    WR Editor Fix is a solo project. Everything is built and tested on ONE PC
+    (Windows 11, NVIDIA RTX, game builds b3258, b3095, b3407 and b3889) on ONE
+    big RP server with many custom cars, maps and clothes - plus the testers who
+    send their logs on Discord.
+
+    SUPPORTED .... it is meant to work there. A problem there is a bug.
+    TESTED ....... it was really run and checked there.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GAME BUILDS
+════════════════════════════════════════════════════════════════════════════════
+
+    ── b3258  (Bottom Dollar Bounties) ───────────────────────────────────────
+       Supported ... yes, every feature
+       Tested ...... yes, everything on this page
+
+    ── b3095  (The Chop Shop) ────────────────────────────────────────────────
+       Supported ... yes, every feature
+       Tested ...... yes: every editor tool, WR Automate, Director Mode with a
+                     controller, cutscene clips, WR Export
+
+    ── b3407  (Agents of Sabotage) ───────────────────────────────────────────
+       Supported ... yes, every feature
+       Tested ...... yes: WR Options, WR Garage, WR Automate + Beat Sync,
+                     Timeline Size, WR Export
+                     not yet: Director Mode, cutscene clips
+
+    ── b3889  (The Kortz Center Heist) ───────────────────────────────────────
+       Supported ... yes, every feature except cutscene recording
+                     (off on b3889 for now)
+       Tested ...... yes: every editor tool, WR Automate Studio, WR Export
+
+    ── Every other FiveM build ───────────────────────────────────────────────
+       The plugin loads and the log names your build. Only a few basic crash
+       fixes run. The safety net, WR Export and the editor tools stay off.
+
+    ── GTA V Enhanced ────────────────────────────────────────────────────────
+       Not supported.
+
+
+    👉  WHICH BUILD AM I REALLY ON?
+        FiveM runs the HIGHER of: the build you start it with (-b3095) and
+        [Game] DefaultBuild in  FiveM.app\CitizenFX.ini  - and a server you join
+        can raise DefaultBuild. So the main menu can say b3095 while the game
+        runs b3258. The WR log tells the truth:
+
+            Running game build: b3258  (...FiveM_b3258_GTAProcess.exe)
+            FiveM's CitizenFX.ini [Game] DefaultBuild=3258 ...
+            [Clips] ...  = the build each clip was RECORDED on
+
+    👉  SERVER CLIPS: THE SERVER DECIDES THE BUILD
+        A clip has the build of the game the server ran when you recorded
+        it. Many servers run FiveM's newest game (b3889) even when they say
+        another build, some still run their own build. Open the editor once
+        from the main menu and look at the  [Clips]  line in the WR log:
+
+            [Clips] ... recorded on another build: Dec-15-2026-Clip-0004 = b3889
+
+        Your clip not in that list = it has the build you are on now.
+        Then start FiveM on your clip's build (DefaultBuild, see below).
+
+    👉  EDIT CLIPS ON THE BUILD THEY WERE RECORDED ON
+        On another build: slow marker jumps, the clip can look different, a
+        short black flash after the clip opens, some clips can crash. That is
+        the build difference, not a WR bug.
+        To edit a b3095 clip: close FiveM, set  DefaultBuild=3095  in
+        CitizenFX.ini, start FiveM on b3095, open the editor from the main menu.
+
+    👉  EVERYTHING SWITCHES ON ONLY WHEN THE ROCKSTAR EDITOR OPENS
+        Nothing is written into the game at FiveM start or while you play on a
+        server. Guide 11 explains it.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WINDOWS, HARDWARE, OTHER PLUGINS
+════════════════════════════════════════════════════════════════════════════════
+
+                                                   SUPPORTED     TESTED
+    Windows 11 .................................... yes           ✅
+    Windows 10 .................................... yes           ➖  (*1)
+    NVIDIA graphics ............................... yes           ✅  RTX 5070 Ti
+    AMD / Intel graphics .......................... yes           ➖
+    WR Export on NVIDIA (NVENC) ................... yes           ✅  HEVC/H.264/AV1
+    WR Export on AMD (VCN) / Intel (Quick Sync) ... yes           ➖
+    WR Export on the CPU encoder .................. yes (H.264)   ✅
+    Controller in Director Mode ................... yes           ✅  Xbox-style pad
+    Mouse + keyboard in Director Mode ............. yes           ✅  (pad smoother)
+    The stock editor export ([WR Export] OFF) ..... yes           ➖  (*2)
+    NVE + ReShade ................................. yes           ✅
+    CoreFX ........................................ yes           ✅
+    RenoDX DLSS 5 (ReShade add-on) ................ yes           ✅
+    QuantV ........................................ yes           ✅
+    GTAV Upscaler (PureDark) 1.14.1 ............... yes           ✅  4 builds
+    ReShade in WR Export videos ................... yes (*3)      ✅  ReShade 6.8.0
+
+    ❌  NOT SUPPORTED - remove them while you test:
+        EVE (ExtendedVideoExport) - WR Export does your exports now
+        Rockstar Editor+ (RE+)
+        ModsHub mods / plugins
+        ENB
+
+    (*1) If the loading screens misbehave on Windows 10, turn them off (Guide 10).
+    (*2) Same playback as WR Export, so it should match.
+    (*3) Only ReShade WITH full add-on support (download it from reshade.me).
+         The standard ReShade download is not supported.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE EDITOR TOOLS - WHAT WAS TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅ = tested      ➖ = not tested yet
+
+    ── Editor-only switch-on ─────────────────────────────────────────────────
+       ✅ b3095: off at the main menu and on a server, on in the editor (from
+          the main menu and from a server), crash fixes, WR Export + WR shakes
+       ➖ b3258, b3407; joining a server after the editor
+
+    ── WR Options page ───────────────────────────────────────────────────────
+       ✅ every row, live, saving back to the ini
+
+    ── WR Automate ───────────────────────────────────────────────────────────
+       ✅ open-road, city and drift clips, Follow Main car, Style Mixed,
+          WR Blend + Hard Cut, Distance / Height, Checks On, obstacle checks
+       ✅ WR Automate Studio on b3889
+       ➖ Follow Main ped, Orbit / Chase alone, Length Timeline, very long
+          clips, projects with several clips
+
+    ── Beat Sync ─────────────────────────────────────────────────────────────
+       ✅ mp3 songs, Cut every Bar, the song in the editor, the edit sheet
+       ➖ other song formats, very long songs
+
+    ── WR Garage ─────────────────────────────────────────────────────────────
+       ✅ a normal car: every row, Pearl + Wheel Colour, Body Parts, wheels,
+          Randomise, Reset, plate texts, saved with the project
+       ⚠️ add-on drift cars work, but their paint slots are mapped their own way
+       ➖ motorbikes, boats, aircraft, many add-on cars
+
+    ── Car Look per marker ───────────────────────────────────────────────────
+       ✅ 5 marker looks in preview and export     ➖ several clips
+
+    ── WR Blend ──────────────────────────────────────────────────────────────
+       ✅ preview + export
+       ➖ attached / look-at markers (they keep Smooth on purpose)
+
+    ── WR Shake + Shake Options ──────────────────────────────────────────────
+       ✅ every style live, preview = export, every Shake Options row,
+          Copy / Paste, Shake Presets, a WR Export with WR shakes
+       ➖ Apply To All on very big clips, b3258 / b3407
+
+    ── Time + weather (whole clip and per marker) ────────────────────────────
+       ✅ 5 exports with 5 different looks, per marker in preview + export
+       ➖ snow on the ground (not supported)
+
+    ── Director Mode ─────────────────────────────────────────────────────────
+       ✅ a take at 50 % speed with a controller, mouse + keyboard
+       ➖ very long takes, Follow on peds
+
+    ── Editor look + Timeline Size ───────────────────────────────────────────
+       ✅ themes, fonts, colours, headers, live + saved, 50 - 300 %
+       ➖ other screen resolutions / UI scales, Timeline Size on Default theme
+
+    ── WR Export ─────────────────────────────────────────────────────────────
+       ✅ every Export screen row, the presets + Save Preset, HEVC / H.264 /
+          AV1, CQP + bitrate, Screen / 1440p / 4K, motion blur 4 - 64 samples,
+          Blur Shape, ReShade, motion blur + sound in one export, your own
+          logo, Export Watermark
+       ✅ GTAV Upscaler 1.14.1 next to WR Export (all 4 builds)
+       ➖ AMD / Intel encoders
+
+    ── WR Quick Menu · WR Buddy · WR Discord Presence ────────────────────────
+       ✅ b3407 + the testers                ➖ other UI scales, Discord web app
+
+    ── WR Languages ──────────────────────────────────────────────────────────
+       ✅ German, French, Polish, Turkish, Russian menus, loading screens
+       ➖ native speakers checking every language
+
+    ── WR World ──────────────────────────────────────────────────────────────
+       ✅ b3095: Road Wetness, Car Lights, Empty City, Clean Cars + Repair,
+          Tyre Marks in preview + export        ➖ b3258 / b3407
+
+    ── WR Lights ─────────────────────────────────────────────────────────────
+       ✅ b3095: every light type, attach, presets, beams in exports
+       ✅ b3889: Lights page, Gizmo, Light Animation, Track Spot,
+          Gizmo ROTATE, Gizmo Ctrl + Z / Ctrl + Y
+       ➖ b3258 / b3407; 10+ lights with shadows
+
+    ── WR Matrix Freeze ──────────────────────────────────────────────────────
+       ✅ b3095 + b3258: every Freeze Camera move, export with / without blur
+       ➖ b3407; several freezes in one clip
+
+    ── WR Face Camera ────────────────────────────────────────────────────────
+       ✅ b3095: every view on a drift clip        ➖ b3258 / b3407
+
+    ── WR Undo ───────────────────────────────────────────────────────────────
+       ✅ b3095: Ctrl + Z / Ctrl + Y, the WR Undo row, add / delete markers
+       ➖ b3258 / b3407 for add / delete markers
+
+    ── WR Longer Recordings ──────────────────────────────────────────────────
+       ✅ b3889: full 128-block recordings, long clips open with any setting
+       ✅ long recordings + two long WR Exports in a row, b3407 long clips
+       ➖ under 8 GB RAM (it stays off there)
+
+    ── Every WR part on its own switch ───────────────────────────────────────
+       ✅ b3889: every switch OFF one by one, on a server clip with many
+          add-on cars - nothing went missing in the clip (a tester, 27 runs)
+
+    ── Older features ────────────────────────────────────────────────────────
+       ✅ core crash fix + specific crash fixes (each built from a real crash)
+       ✅ No seek freeze (one big server, 225+ seeks)
+       ✅ free camera: leash, zoom, collision, speed
+       ✅ cutscene recording + free camera on blocked clips (b3258, b3095)
+       ✅ WR loading screens on Windows 11, borderless
+       ✅ NVE export freeze fix (4 exports in a row, several sessions)
+       ➖ crashes nobody reported yet; Windows 10; exclusive fullscreen
+
+
+════════════════════════════════════════════════════════════════════════════════
+  KNOWN ISSUES
+════════════════════════════════════════════════════════════════════════════════
+
+    •  The editor opened from a server (ESC > Rockstar Editor) keeps the stock
+       editor look and the R* logo on the export watermark. Open the editor
+       from the FiveM main menu for those.
+    •  Joining a server AFTER you used the editor switches the editor tools
+       off for the rest of that FiveM run. Restart FiveM to edit again.
+    •  Edit clips on the game build they were recorded on (see above).
+    •  A crash while editing some clips with add-on cars
+       (ERR_MEM_EMBEDDEDALLOC_GUARD_1) can still happen. A guard is in, the
+       cause is still being chased.
+    •  Opening a project and then exporting can still crash on some clips
+       (much less since v1.2.0). Restart FiveM between big renders.
+    •  Server clips opened from the main menu need every file of that server
+       in your FiveM cache. Cars, people or map parts that never loaded stay
+       missing - WR Editor Fix only keeps the editor from crashing on them.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HELP IT GET TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    Running something from a "not tested yet" line - another game build,
+    Windows 10, an AMD or Intel card, add-on cars, big projects? Tell me how it
+    went on Discord, working or not, and send your  WR Editor Fix\Logs  folder.
+    That is how a ➖ turns into a ✅.
+
+    Discord:  https://discord.com/invite/FKJ27bhqfJ

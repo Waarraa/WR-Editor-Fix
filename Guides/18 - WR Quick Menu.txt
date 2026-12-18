@@ -1,0 +1,102 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR QUICK MENU                                                          ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Your favourite WR pages, one key away. Press J and a round WR menu opens
+    over the clip editor: point at a slot, press Enter, and you are on that WR
+    page. You choose what goes in the 8 slots.
+
+    Key .............. J  (controller: L3 = left stick press)
+    Works ............ while you edit a clip (not during an export, a WR Automate
+                       build or a Director take)
+    Saved in ......... WR Editor Fix\Quick Menu.json
+    Ini .............. [WR Quick Menu]
+
+
+════════════════════════════════════════════════════════════════════════════════
+  OPEN AND PICK
+════════════════════════════════════════════════════════════════════════════════
+
+    J / L3 ................ opens and closes the Quick Menu
+    MOUSE ................. point at a slot, left click opens it, right click
+                            or a click outside closes, the wheel steps round
+    LEFT / RIGHT .......... step round the slots
+    UP / DOWN ............. top / bottom slot
+    LEFT STICK ............ points at a slot
+    ENTER / A ............. opens the selected slot
+    ESC / B ............... closes the menu
+
+    👉  NO MARKER PICKED?  It picks one for you: stopped between markers (no
+        marker menu open)? Pick a slot anyway - the playhead jumps to the
+        nearest marker, its menu opens and then the WR page. No M first.
+    👉  The editor behind it does not react while the menu is open (Ctrl + Z /
+        Ctrl + Y do nothing then).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  CHANGE WHAT IS IN A SLOT
+════════════════════════════════════════════════════════════════════════════════
+
+    Select a slot and press  C  (controller:  Y ). A big panel opens with every
+    option as a tile.
+
+    MOUSE ................. point at a tile to read it, click puts it in the slot
+    ARROWS / LEFT STICK ... one tile at a time
+    ENTER / A ............. puts the selected tile in the slot
+    ESC / B / RIGHT CLICK . cancel - the slot stays as it was
+    SMALL WHEEL / 1 - 8 /
+    LB / RB ............... change another slot right there
+
+    "Now" = the option already in this slot. "Slot N" = it is in another slot.
+    Saved at once, kept after a restart.
+
+    THE OPTIONS
+    Edit Camera, WR Camera, WR Time & Weather, WR Lights, WR Garage, WR World,
+    WR Automate, WR Undo, WR Director, WR Editor Look, WR Shake Options,
+    WR Marker Options, Matrix Freeze, Face Camera, WR Clear Timeline
+
+
+════════════════════════════════════════════════════════════════════════════════
+  CHANGE THE KEY
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Options > WR Editor Look > Quick Menu Key:  Enter, then the new key.
+    Saved and working right away. Esc cancels.
+
+    Refused (with the reason): keys the editor uses - Enter, Space, Tab,
+    Delete, the arrows, W A S D Q E Z M H, [ ], C (the edit key), F8 (FiveM
+    console), the Windows keys. The controller button stays L3.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  INI   ([WR Quick Menu])
+════════════════════════════════════════════════════════════════════════════════
+
+    Enabled = ON ...... OFF = off
+    Key = J ........... the key (also in WR Editor Look > Quick Menu Key)
+    PadButton = L3 .... L3, R3, Back, Y, X, DpadUp, DpadDown or None
+    Glass = ON ........ ON = frosted glass, OFF = solid dark panels
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  The frosted glass is one picture of the game taken when the menu opens.
+    •  The Quick Menu is WR Editor Fix's own window over the game - never in an
+       export.
+    •  The page is English for now; the WR languages come later.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3407 + the testers on b3258 / b3095 / b3407: J / L3, mouse, arrows,
+        pad, slot picks, saved slots, tile picker, glass, Quick Menu Key
+    ✅  Nearest-marker pick on b3407
+    ➖  Other screen resolutions / UI scales

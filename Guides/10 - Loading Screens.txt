@@ -1,0 +1,112 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     LOADING SCREENS                                                        ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Two WR screens replace FiveM's own: one while the Rockstar Editor opens
+    (launch screen) and one while a clip loads (clip screen). Both close by
+    themselves the moment the editor is ready.
+
+    Ini .............. [Editor Loading Screen]  (needs a relaunch)
+    Default .......... both on in the shipped ini
+    Needs ............ Microsoft Edge WebView2 Runtime (built into Windows 11;
+                       on Windows 10 it comes with Edge). Missing? The log says
+                       so and FiveM's own screens are used.
+    Best with ........ the game in Windowed Borderless
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE LAUNCH SCREEN
+════════════════════════════════════════════════════════════════════════════════
+
+    Press  Rockstar Editor  +  Yes  on the FiveM main menu and it shows at once.
+
+    VERSION ......... the version you run
+    GAME BUILD ...... the build your game runs, its GTA V update, and whether
+                      the editor tools are on for it
+                      (b3258, b3095, b3407, b3889: on)
+    PLUGINS ......... what else is in your plugins folder:
+                      NVE, QuantV, CoreFX, ReShade, RenoDX DLSS 5 = Supported
+                      RE+ and EVE = Not supported
+                      any other .asi = Not tested (by file name)
+    RUNNING NOW ..... what is on in YOUR ini: crash fix, No seek freeze, free
+                      camera switches, camera speed, WR Automate, theme, font
+    UPDATE LOG ...... the newest releases from GitHub, with an "Update
+                      available" box when a newer version is out
+    TIPS + PROGRESS . tips about WR features, live load progress
+
+    👉  Double-click it to close it early. It stays out of the way at the main
+        menu and when you join a server.
+
+    ── RED NOTICES ───────────────────────────────────────────────────────────
+       RE+ INSTALLED .......... RE+ is not supported and never will be. If you
+                                crash, remove RE+ first before a ticket.
+       EVE INSTALLED .......... EVE is not supported anymore. Remove it - WR
+                                Export does your exports. (While EVE stays on,
+                                WR Export stands aside: two exporters at once
+                                can crash.)
+       GAME BUILD NOT SUPPORTED a build WR Editor Fix does not know yet
+                                (anything but b3258, b3095, b3407, b3889):
+                                only a few basic crash fixes run. The safety
+                                net, WR Export and all editor tools stay off.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE CLIP SCREEN
+════════════════════════════════════════════════════════════════════════════════
+
+    A minimal WR screen while a clip loads (after pressing Edit), instead of the
+    stock "Preparing clip" screen, with rotating tips. Double-click to close it.
+
+    👉  The clip screen does not show while an EXPORT loads the clip. You see
+        the stock Rockstar loading screen there - that keeps car parts right
+        in exported videos.
+
+    ── A CLIP FROM ANOTHER GAME BUILD ────────────────────────────────────────
+       When the clip was recorded on another build than the one FiveM runs, a
+       red note shows:
+         "Clip recorded on b3258 · this game build is b3095 - edit clips on
+          the build they were recorded on."
+       On another build marker jumps can get slow, the clip can look different,
+       some clips can crash, and a short black flash can show right after the
+       clip screen closes. The log has the same in its  [Clips]  lines.
+
+    👉  The clip screen follows the WR language (from the next clip load).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE SWITCHES   ([Editor Loading Screen])
+════════════════════════════════════════════════════════════════════════════════
+
+    LaunchScreen = ON ............ the launch screen (OFF = FiveM's own)
+    LaunchScreenTimeoutSec = 300 . safety cap: closes after this many seconds
+                                   anyway (30 - 900)
+    ClipScreen = ON .............. the clip screen (OFF = stock "Preparing clip")
+    UpdateCheck = ON ............. ask GitHub for the update log
+                                   (OFF = no network request, built-in log)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SOMETHING LOOKS WRONG?   (or Windows 10)
+════════════════════════════════════════════════════════════════════════════════
+
+    The screens are tested on Windows 11. On Windows 10, or if anything looks
+    wrong while the editor opens (black / white / frozen screen, flickering,
+    the game minimising, a missing or double mouse cursor):
+
+    1.  Set  LaunchScreen = OFF  and  ClipScreen = OFF .
+    2.  FiveM's own screens come back. NOTHING else changes - the crash fix and
+        every other feature keep working.
+    3.  Send your  Logs  folder on Discord so it can be fixed.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  Windows 11, windowed borderless, one PC
+    ✅  No clip screen during exports: b3889, b3258, b3095, b3407
+    ➖  Windows 10, exclusive fullscreen, other PCs

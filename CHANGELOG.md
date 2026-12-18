@@ -4,6 +4,170 @@
 All notable changes to WR Editor Fix. Known issues of the current version are
 always listed in the README's "Known issues" section.
 
+## v1.2.0 — b3889, WR Automate Studio, WR Music
+
+Everything since v1.1.0, tested by the WR testers over seven tester builds (5 - 11)
+on game builds b3889, b3258, b3095 and b3407.
+
+### Game builds
+- **b3889 (The Kortz Center Heist) is supported** - every WR tool, WR Export and
+  the crash fixes. Cutscene recording stays off on b3889.
+- **Server clips: the server decides the build.** Many servers now run FiveM's
+  newest game (b3889) even when they say another build. The `[Clips]` line in
+  the WR log shows the build of every clip - edit a clip on that build.
+- WR Editor Fix now reads the real build of the game it runs in (the game's own
+  build date), not only its process name.
+- The "game build not supported" warning says plainly what runs there: only a
+  few basic crash fixes - the safety net, WR Export and the editor tools stay
+  off.
+
+### New
+- **WR Automate Studio** - WR Options -> WR Automate opens WR Automate as its own
+  WR window: tabs **Shots / Camera / Story / Timeline / Music / Beat FX /
+  World**, big buttons and cards, a live summary and a big AUTOMATE button.
+  **Presets** (save / load the whole setup) and **Surprise me** (a random
+  watchable mix). Follows the WR language (a few newer texts are still
+  English). `[WR Automate] Studio = OFF` brings back the
+  old menu rows. Guide 02.
+  - **Timeline strip:** every marker of the clip, a playhead, PLAY, click / drag
+    to jump. **+ MARKER** (or M) adds a marker at the playhead, Left / Right =
+    one beat. Click a marker: everything on it with an X to remove one, **UNDO /
+    REDO** (Ctrl + Z / Ctrl + Y).
+  - **Drag onto markers:** cards for WR Camera (shakes, Hit FX, Face Camera
+    views, blend, speed), WR Garage paints, WR World, Time & Weather, WR Lights
+    colours and Effects - drop one on a marker, or on empty space for a new
+    marker with it.
+  - **Pins:** put Shot, Shake, Speed, Freeze, Time, Weather, Paint or Cut pins on
+    moments of the clip - WR Automate uses each one right there and fills the
+    rest. **Re-roll a part:** drag over a part, only that part is made again.
+  - **Music on a waveform:** drag the video-length window to the part of the
+    song you want, the drops are marked, Snap to the beat. **USE THIS SONG** puts
+    the song on the clip without a WR Automate run, so you place markers on the
+    beat yourself.
+  - **Shots:** Follow **Other car** (pick the car from a list), Styles
+    **Telephoto** + **Showcase** (hero shots, wheel / exhaust close-ups, Driver /
+    Dash / Exhaust / Wheel cams riding on the car), Cut Patterns, Shot Variety,
+    Speed Match, Drift Mode, Vertical Safe (9:16), Keep My Markers, Even Speed,
+    Speed Ramps.
+  - **Story:** Start (Sky Drop / Wide Reveal / Behind Cover / Cut In) and End
+    (Ride Out / Hero Freeze / Drive Away / Hard Cut / Drop Cam).
+  - **Music:** Accent Aware, Tempo Follow, Build-Up, Drop on the Action (the drop
+    lands on the clip's biggest moment), Sky Drop, Sidechain Shake, Freeze on
+    the Drop. Matrix freezes stay on the beat.
+  - **World:** Time of Day + Weather (Off / Fixed / Mixed), Time Drop, Weather
+    Drop, Paint Drop, **WR Tuning Montage** (one WR Garage part per beat, the
+    whole build on the drop), Lights (Car Glow / Key Light / Drop Lights), Film
+    Look (one look, a look per shot, or B&W to Colour on the drop).
+  - Every run also writes its cuts as **VEGAS Pro markers**
+    (`WR Editor Fix\Automate Edits\`).
+- **WR Music in WR Export** - Export screen -> **WR Music**: the clip's song
+  (WR Automate or USE THIS SONG) is mixed into the exported video, in sync.
+  `[Audio] WRMusic` in `WR_Export_Settings.ini`.
+- **WR Export file size targets** - Video Quality has **10 / 25 / 50 / 100 / 500
+  MB File**: the video lands just under that size, sound included (made for
+  Discord's upload limits). `[Video] TargetSizeMB`.
+- **WR Lights page + Gizmo** - WR Options -> WR Lights opens one WR window with
+  your lights and every setting of the picked one. **Move With Mouse**: drag the
+  X / Y / Z arrows on screen, **ROTATE** (R) to aim a spot, Ctrl + Z / Ctrl + Y
+  right on the page (one drag = one step). Follows the WR language.
+  `[Scene Lights] Page = OFF` brings back the old rows. Guide 15.
+- **WR Light Animator** - Pulse / Flicker / Heavy Flicker / Strobe / Beat Pulse /
+  Beat Strobe per light, the same in Play and the export.
+- **WR Lights: Track Spot** - a follow spot that always aims at the recorded car
+  (or the player on foot).
+- **New camera views** (WR Marker Options -> Face Camera): **POV Cam**, **Chest
+  Cam**, **Selfie Cam**, **Back Cam** (riding on the player, in a car too),
+  **WR Drop Cam** (the camera falls like a dropped GoPro and rests on the
+  ground), **Dolly Zoom In / Out**, and the car rigs Driver / Dash / Exhaust /
+  Wheel Cam.
+- **WR Shake "Phone"** - filmed on a phone held out while walking.
+- **Hit FX** (WR Marker Options) - Whip Left / Right, Zoom Punch, Push In at a
+  marker.
+- **Freeze FX** - Light Sweep and / or Photo Flash during a Matrix freeze, and a
+  new Freeze Camera move: **Walk Around**.
+- **Film Look** (WR Marker Options) - Cinematic, Punchy, Washed, Moody, Dreamy,
+  Black & White, Silver in one pick.
+- **Even Speed** (WR Marker Options) - the camera travels the WR Blend path at
+  one steady speed.
+- **WR Safe Zones** (WR Camera) - 9:16 TikTok / Shorts / Reels, 4:5 and 1:1 crop
+  guides with their buttons and caption areas, rule of thirds. Only on your
+  screen, never in an export.
+- **WR Letterbox** (WR Camera) - black cinema bars 2.39:1 / 2.00:1 / 1.85:1,
+  burnt into WR Export videos.
+- **WR Speedometer** (WR Camera) - a WR speed gauge of the recorded car, km/h or
+  mph, on screen and in every WR Export video.
+- **WR First Person Camera Unlock + WR Cutscene Camera Unlock** - the old
+  `FreeCameraOnBlockedClips` is now two switches (`[Editor Camera]`), both off
+  by default. An old ini with `FreeCameraOnBlockedClips = 1` turns both on.
+- **Quick Menu picks the nearest marker** - stopped between markers, a Quick
+  Menu pick jumps to the nearest marker and opens its menu for you.
+- **Every WR part has its own switch** - `Enabled = OFF` in `[WR Export]`,
+  `[Editor Camera]`, `[Editor World]`, `[Scene Lights]`, `[Editor Look]`,
+  `[WR Quick Menu]`, `[WR Buddy]`, `[WR Discord]`, `[WR Menus]` and `[WR
+  Automate]`. Every switch reads ON / OFF (1 / 0 still work). The log lists
+  what is switched off.
+- **`[Clip Loading] MoreLoadingTime`** (on) - the game waits up to 20 s instead
+  of 5 s for a car, person or prop that is slow to load in a clip.
+
+### Changed
+- **WR Longer Recordings - one new method on every build.** Only the replay
+  memory size is set when FiveM starts, the recording length once the game has
+  started. Max **128 blocks (~604 MB, about 1 min 45 s in busy city traffic)**,
+  was up to 220 - the old way froze FiveM's loading on b3889. Auto: 8 GB RAM =
+  64 blocks, 12 GB = 96, 16 GB or more = 128. Guide 21.
+- **Long clips always open**, with any RecordBlocks setting (even OFF): WR checks
+  your clips at FiveM start and gives the replay memory room for the longest
+  one.
+- **WR Automate OFF is fully off** - its page is not loaded at all.
+- **The WR header shows up much faster** (Theme = WR) - seconds instead of up to
+  minutes on PCs with a lot of add-on content.
+- **WR Export and GTAV Upscaler 1.14.x** - 1.14.x hooks the same game function
+  WR Export uses for its clock; WR Export now chains after it, so Frame Rate and
+  Motion Blur work next to it.
+- **ReShade + Frame Rate no longer depend on the motion blur clock** - when
+  another plugin blocks it, only motion blur and Matrix freezes turn off for that
+  export.
+- A warning in the log when GTAV Upscaler has DLSS 5 on with upscaling off (the
+  smeared picture).
+- **The log keeps the last 60 logs** in `Logs\Old Logs`, names add-on files that
+  did not load in your clip, and writes a repeating line only 20 times plus a
+  summary every 10 s at SessionLog 3.
+- **Plain-words notes in the log:** Add-on content note (a model of the clip is
+  not loaded), Export note (the safety net stepped in while an export ran -
+  watch that video), Server file note (a server data file broke while the clip
+  loaded).
+- The clip screen no longer shows while an export loads the clip (keeps car
+  parts right in the video).
+- WR Garage + Tuning Montage on **add-on cars** keep the parts the car was
+  recorded with (the editor can only show those) and change wheels / paint.
+
+### Fixed
+- Clips from a server with add-on cars opened from the main menu no longer load
+  forever ("Preparing clip" with a huge log).
+- Crash right after exporting a clip from another build or with server cars (the
+  safety net stays on 5 s after the export).
+- Broken or missing car / bike parts in some exports.
+- People and cars with a missing skeleton or bone list (snake-zebra-idaho,
+  carolina-glucose-purple, pluto-five-steak) - the game's own "no such bone"
+  path runs.
+- Fire hoses and other ropes of an unknown type: no crash when they are drawn,
+  moved or when you jump around in the clip (washington-solar-diet,
+  lima-autumn-mexico) - the rope is left out of the picture.
+- Exporting the same clip twice in one FiveM start: an object whose model was
+  thrown away on the reload is no longer built (crash at the export end).
+- **Crash a few seconds after an export** of a clip you had opened before, or of
+  the same clip again (four-lion-four, burger-hawaii-kentucky,
+  artist-single-batman, carpet-shade-cup): the export loads the clip again and
+  can leave a car, person or object whose model is gone. That one object is
+  left alone now - also in the editor's menus after the export. Tested: one
+  server clip with 5000+ add-on files exported 3 times in one FiveM start.
+- More game instructions the safety net can step over (uranus-whiskey-wolfram).
+- WR Export with a Matrix freeze (Fast / no motion blur) hung at the end and the
+  sound came out longer than the picture.
+- WR Empty City: what the hidden people hold (cups, phones) stays hidden in
+  exports too.
+- An undo / redo of WR Lights keeps the playhead where it is.
+
 ## v1.1.0 — Editor-only, WR Quick Menu, WR Buddy, 27 languages
 
 The biggest update so far: everything since v1.0.1, tested by the WR testers on

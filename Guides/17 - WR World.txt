@@ -1,0 +1,80 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR WORLD                                                               ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Change the world your clip plays in: wet roads without rain, every car's
+    lights on, an empty city, no tyre marks. What you see in the editor is what
+    the WR Export video gets.
+
+    Where ............ WR Options > WR World
+    Works in ......... the Rockstar Editor only
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE ROWS
+════════════════════════════════════════════════════════════════════════════════
+
+    ROAD WETNESS .... Clip / Dry / Damp / Wet / Soaked
+                      How wet the roads look - without making it rain.
+                      Clip = as recorded
+                      Dry = dry roads even in a rain clip (the rain still falls)
+                      Damp = a light sheen
+                      Wet = wet asphalt with reflections
+                      Soaked = puddles and a mirror-like road, even on a sunny day
+
+    CAR LIGHTS ...... Clip / On / Full Beam / Off   (every car in the clip)
+                      On = headlights on for night shots of a daylight clip
+                      Full Beam = high beams
+                      Off = all lights off, tail lights too
+
+    CLEAN CARS ...... Clip / 0 - 15
+                      How dirty every car looks: 0 = spotless ... 15 = filthy
+
+    REPAIR .......... Clip / Repaired
+                      Repaired = the game's own full repair on every car (dents,
+                      scratches, windows, lights). Enter on Repaired = repair
+                      again. Parts that broke off in the recording stay off.
+
+    EMPTY CITY ...... Off / On
+                      On = every other car and person disappears. Only the
+                      recorded player, their car and the people in it stay
+                      (also your parked car while you stand next to it).
+                      What the hidden people hold (cups,
+                      phones, bags) is hidden in WR Export videos too.
+
+    TYRE MARKS ...... On / Off
+                      Off = no tyre / skid marks from the cars. Uses the game's
+                      own "no decals" switch, so blood and bullet holes go too.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    👉  SOAKED ON A SUNNY CLIP is the look: a rain-soaked road at golden hour,
+        no rain falling, no grey sky. Set the time in WR Time & Weather.
+    👉  CAR LIGHTS ON AT NIGHT: set the time first (for example Hour 22) - a
+        clip recorded at noon then gets cars driving with lights on.
+    •  Dry on a rain clip keeps the rain falling but takes the wet road away.
+    •  Indoors (tunnels, garages) the game never shows wet floors.
+    •  Tyre marks painted into GTA's road textures are part of the map and stay.
+    •  Road Wetness, Car Lights, Clean Cars and Empty City are PER CLIP: every
+       fresh clip starts at the defaults (Clip / Clip / Clip / Off). A clip you
+       open again while the game runs gets back what you picked. Not kept in
+       the ini. A WR Export plays each clip with its own picks.
+    •  Tyre Marks is kept for the next launch
+       ([Editor Time Weather] TyreMarks in WR_Editor_Fix.ini).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3095: Road Wetness (every level, rain + sunny clips, playing + WR
+        Export, steady frame to frame); Car Lights (city clip with 90 cars + a
+        car clip); Empty City (preview + export); Tyre Marks (preview + export)
+    ➖  b3258 / b3407 in game (their game code was checked byte for byte)

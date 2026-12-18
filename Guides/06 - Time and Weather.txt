@@ -1,0 +1,102 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     TIME AND WEATHER                                                       ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Play any clip at another time of day and weather - for the whole clip, or
+    changing from one marker to the next (hard cut or smooth time-lapse). The
+    lighting follows and the export renders exactly what you see. Nothing is
+    written into your clips.
+
+    Where ............ WR Options > WR Time & Weather   (whole clip)
+                       Cameras > WR Marker Options      (per marker)
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Ini .............. [Editor Time Weather]
+    Saved in ......... your project (the WR Options pick + every marker)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  FOR THE WHOLE CLIP   (WR Options > WR Time & Weather)
+════════════════════════════════════════════════════════════════════════════════
+
+    HOUR ................. the hour every clip of the project plays at (00 - 23)
+    MINUTE ............... the minute (00 - 59)
+    WEATHER .............. Extra Sunny, Clear, Clouds, Smog, Foggy, Overcast,
+                           Rain, Thunder, Clearing, Neutral, Snow, Blizzard,
+                           Light Snow, Xmas, Halloween
+    BACK TO RECORDED ..... Enter: back to what each clip was recorded with
+                           (markers with their own time & weather keep theirs)
+    REMOVE MARKER WEATHER  Enter twice: every marker loses its own time & weather
+
+    👉  The rows show the clip's own recorded time and weather until you change
+        them. Your pick stays for every clip until Back to Recorded or a FiveM
+        restart.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  PER MARKER   (Cameras > WR Marker Options)
+════════════════════════════════════════════════════════════════════════════════
+
+    TIME & WEATHER ....... On = this marker has its own time and weather
+    HOUR / MINUTE ........ the time from this marker on
+    WEATHER .............. the weather from this marker on
+    CHANGE ............... Cut    = switches when playback reaches the marker
+                           Smooth = changes gradually from the previous time &
+                                    weather marker (or the clip start) and
+                                    arrives exactly here
+
+    👉  Switching it On starts with the look on screen. A marker's time and
+        weather wins over the WR Options pick from that marker on.
+
+    ── SMOOTH = TIME-LAPSE ───────────────────────────────────────────────────
+       The clock runs FORWARD from the previous look to this marker's time, and
+       the weather blends over the same stretch.
+       Example: marker 1 at 18:00 Clear, marker 2 at 22:00 Rain with Smooth ->
+       the sun sets and the rain rolls in between the two markers.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WITHOUT THE MENU   (the ini)
+════════════════════════════════════════════════════════════════════════════════
+
+        [Editor Time Weather]
+        TimeWeatherOverride = ON   ; use Time / Weather below
+        Time = 21:30               ; HH:MM, blank = the clip's own
+        Weather = RAIN             ; blank = the clip's own
+
+    These keys reload live: edit, save, it applies within a second.
+    TimeWeatherOverride = OFF  (default) = as recorded.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TYRE MARKS
+════════════════════════════════════════════════════════════════════════════════
+
+    Moved to  WR Options > WR World > Tyre Marks  (Guide 17).
+    Off = no tyre / skid marks from the cars, in preview and export. It uses
+    the game's own "no decals" switch, so blood and bullet holes go too.
+    Marks painted into the road textures are part of the map and stay.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    👉  Night car shots: time + weather on the marker, plus WR Garage
+        Lights = On (Guide 03).
+    👉  One clip at sunset, the next at night: put each look on that clip's
+        first marker.
+    •  Snow weather does not add snow on the ground - only the sky, the light
+       and falling snow.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  WR Options: 5 exports with 5 different looks
+    ✅  Per marker: cut and smooth markers in preview + export
+    ➖  Snow on the ground (not supported)

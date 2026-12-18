@@ -1,0 +1,191 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR BLEND AND WR SHAKE                                                  ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Camera paths and camera shake, in every marker's Cameras page.
+
+    WR BLEND ... a smooth camera path that passes every marker exactly on time
+    WR SHAKE ... real handheld, footstep, car, drone and helicopter shake, with
+                 its own Shake Options page, copy / paste and Shake Presets
+
+    Both look the same in the preview and in your export, and both are saved
+    with your project.
+
+    Where ............ marker menu > Cameras
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Ini .............. none - everything is in the editor menu
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WR BLEND
+════════════════════════════════════════════════════════════════════════════════
+
+    WHAT IT FIXES
+    The stock Smooth blend lets a spring chase the camera: it always lags behind
+    the markers, arrives late and never quite ends where you put it.
+    WR Blend passes EVERY marker exactly at its time, and its speed flows
+    smoothly through the markers. Position, rotation and zoom follow one path.
+
+    HOW TO USE IT
+    1.  Select a marker > Cameras.
+    2.  On the  Blend  row, go right past Smooth to  WR .
+    3.  Do the same on the markers the move should flow through.
+    4.  Play the clip.
+
+    GOOD TO KNOW
+    •  WR Blend is for FREE camera markers. Attached / look-at markers keep the
+       stock Smooth for now.
+    •  The first and last markers of a path start and end naturally - the
+       camera eases into the curve.
+    •  WR Automate puts WR Blend on every marker it makes.
+    •  EVEN SPEED  (Cameras > WR Marker Options > Even Speed): the camera
+       travels the WR Blend path at one steady speed.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WR SHAKE
+════════════════════════════════════════════════════════════════════════════════
+
+    HOW TO USE IT
+    1.  Select a marker > Cameras.
+    2.  On the  Shake  row, go right past Explosion to  WR .
+    3.  New rows appear below it:  WR Shake  (the style),  Strength ,  Speed
+        and  Shake Options  (Enter opens it).
+
+    Up / Down picks a row, Left / Right changes it, Enter opens / runs, Back
+    goes one page back.
+
+    ── THE STYLES ────────────────────────────────────────────────────────────
+       HANDHELD ...... someone holding the camera: slow natural sway, a tiny
+                       tremble, breathing. The classic cinematic look.
+       WALK .......... carried while walking: a soft bounce on every step
+       RUN ........... carried while running: bigger, faster bounce - chases
+       CAR ........... mounted on a car: road buzz, bumps, leaning in turns
+       HELICOPTER .... a slow floating drift with a fast rotor buzz
+       EARTHQUAKE .... the ground rolls and jolts in bursts
+       DRONE ......... a soft, gimbal-steady float with a slow drift
+       BOAT .......... the swell rolls the camera over seconds, wave slaps
+       SHOULDER RIG .. a pro shoulder camera: heavier and steadier than Handheld
+       MOTORBIKE ..... hard engine buzz, rough road, deep leans in turns
+       COMBAT ........ nervous hand, quick reframes, sudden jolts like hits
+       PHONE ......... a phone held out while walking: soft stabilised sway,
+                       hand tremor, walking bob, slow horizon lean, quick
+                       reframing nudges
+       CUSTOM ........ build your own with Turn, Slide, Shiver and Steps
+
+    ── THE CAMERAS PAGE ROWS ─────────────────────────────────────────────────
+       WR SHAKE ...... the style
+       STRENGTH ...... how much it shakes: 1.0 = as made, 2.0 = double,
+                       0.5 = half, 0 = none   (0 - 5.0)
+       SPEED ......... how fast: 100 % = as made, lower = calmer,
+                       higher = more nervous   (10 - 500 %)
+       SHAKE OPTIONS . Enter  ->  the WR Shake Options page
+
+    👉  A marker you switch to WR starts with the style, Strength and Speed you
+        used last. The Shake Options page starts clean.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WR SHAKE OPTIONS
+════════════════════════════════════════════════════════════════════════════════
+
+    Cameras > Shake Options (Enter).  Everything for this marker's shake.
+
+    ── CUSTOM STYLE ONLY ─────────────────────────────────────────────────────
+       TURN .......... how far it turns and tilts, degrees
+                       (0.5 subtle, 1 natural, 3+ wild)
+       SLIDE ......... how far it drifts, cm (1 - 3 for close-ups)
+       SHIVER ........ fast small vibration on top (0 % smooth, 100 % only
+                       vibration)
+       STEPS ......... Off / Walk / Run - a bounce on every step
+
+    ── EVERY STYLE ───────────────────────────────────────────────────────────
+       VARIATION ..... the same style, moving differently (1 - 99)
+       FADE IN ....... seconds until full strength, starts from still (0 - 10 s)
+       FADE OUT ...... seconds before the NEXT marker to calm down (0 - 10 s)
+       IMPACT ........ a one-shot kick at this marker: drops, nods, springs back
+                       - a bump, landing, hit. Great on cuts. (0 - 5.0)
+       ZOOM .......... zoom shake. Enter: Off > In > Out > Mixed (see below)
+       LEVEL HORIZON . On = the shake never tilts the horizon
+       COPY SHAKE .... copies this marker's whole shake
+       PASTE SHAKE ... puts the copied shake on this marker
+       APPLY TO ALL .. Enter TWICE: this shake on every camera marker of the
+                       clip (their WR shakes are replaced, stock shakes stay).
+                       No undo.
+       PRESET ........ your saved shakes. Enter puts one on this marker.
+       SAVE PRESET ... saves this marker's shake as a new preset
+       RESET OPTIONS . everything on this page back to normal (style, Strength
+                       and Speed stay)
+
+    ── ZOOM SHAKE ────────────────────────────────────────────────────────────
+       In ....... the zoom wanders between the marker's zoom and your level,
+                  zooming in
+       Out ...... the same, zooming out
+       Mixed .... wanders anywhere between 0.70x and 2.00x
+       Left / Right picks the In / Out level (0.45x - 50x). Speed changes how
+       fast the zoom wanders too.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  COPY A SHAKE TO OTHER MARKERS   (the fast way)
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Marker A > Cameras > Shake Options > Copy Shake.
+    2.  Go to marker B. If its Shake is None, its Cameras page now shows a
+        Paste Shake  row under Shake - Enter turns WR shake on, with the copy.
+        (Marker B already on WR?  Use Paste Shake on its Shake Options page.)
+
+    👉  A marker with a STOCK shake (Handheld, Drunk ...) can not take a paste.
+        Set its Shake to None first.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SHAKE PRESETS
+════════════════════════════════════════════════════════════════════════════════
+
+    Every preset is one file:
+        FiveM.app\plugins\WR Editor Fix\Shake Presets\<name>.json
+
+    •  The file name is the preset name (letters, digits, space and  - _ ( ) . +
+       up to 32 characters). Saved presets are named "My Walk 1", "My Walk 2"
+       ... - rename the .json to give it your own name.
+    •  A preset holds the style, Strength, Speed and every Shake Options value.
+    •  Copy, rename or delete them in Explorer - the list is read again every
+       time you open Shake Options.
+    •  Share a preset = send the .json file.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  The shake is worked out from the clip time, so it is IDENTICAL every
+       time - preview, scrubbing back and the export.
+    •  With a blend between two markers, one shake fades into the next.
+    •  With motion blur in WR Export, the very fast part of a shake (Car /
+       Motorbike buzz, Shiver) gets softer. That is normal.
+    •  The marker's stock shake stays None underneath.
+    •  The Shake Options page of a Custom marker is full (16 rows - the
+       editor limit).
+
+    ── SAVED WITH YOUR PROJECT ───────────────────────────────────────────────
+       Every marker's WR Blend and WR Shake goes into
+       WR Editor Fix\Projects\<project name>.json  right after you change it.
+       Clips are recognised by their recording, so trimming, moving or deleting
+       other clips does not move settings to the wrong clip. Plain JSON, one
+       line per marker - back it up or delete it.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  WR Blend in preview + export; every WR Shake style live; Shake Options,
+        Copy / Paste, Shake Presets; a WR Export with WR shakes; saving and
+        reopening a project (12 marker settings back)
+    ➖  Attached / look-at markers (they keep Smooth on purpose); trimming /
+        moving clips in a big project

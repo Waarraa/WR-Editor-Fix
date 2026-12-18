@@ -1,0 +1,142 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR GARAGE                                                              ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Tune the car inside the editor - paint, livery, lights, plate and body
+    parts, live. The export renders the car exactly as you see it.
+
+    Where ............ WR Options > WR Garage
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Ini .............. [WR Garage] PlateTexts  (the plate texts) - the rest is in
+                       the editor menu
+    Saved in ......... your project  (WR Editor Fix\Projects\<project>.json)
+
+    👉  WR Garage tunes the car the recorded player drives (or, if the recorded
+        focus is a car itself, that car).
+    👉  A different look from one marker on?  Guide 04 (Car Look per marker).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK START
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Open a clip, select a marker.
+    2.  WR Options > WR Garage (Enter).
+    3.  Every row starts at  As recorded . Left / Right steps through the
+        values - the car changes at once.
+    4.  Back returns to WR Options.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE ROWS
+════════════════════════════════════════════════════════════════════════════════
+
+    CAR ............. Player's car / No car found  -  was a car found?
+    LIVERY .......... As recorded, Off, every livery the car has (by name).
+                      A livery covers the paint - Off shows the colours.
+    PRIMARY ......... main paint colour (22 colours)
+    SECONDARY ....... second colour: stripes, trim, wheels on some cars
+    FINISH .......... Normal, Metallic, Pearl, Matte, Metal, Chrome
+    PEARL ........... pearlescent shine over the paint (22 colours)
+    WHEEL COLOUR .... rim colour (22 colours)
+    NEON ............ underglow neon, all four sides (22 colours)
+    XENON ........... headlight colour: White, Blue, Electric Blue, Mint Green,
+                      Lime Green, Yellow, Golden Shower, Orange, Red,
+                      Pony Pink, Hot Pink, Purple, Blacklight
+    LIGHTS .......... On / Full Beam / Off   (every car at once: WR World >
+                      Car Lights)
+    WINDOW TINT ..... None, Pure Black, Dark Smoke, Light Smoke, Limo, Green
+    PLATE TEXT ...... As recorded, then your texts from  WR_Editor_Fix.ini >
+                      [WR Garage] PlateTexts  (comma separated, max 8
+                      characters each - default WR, WR EDIT, WARRAA, CINEMA,
+                      DRIFT, NIGHTRUN)
+    PLATE STYLE ..... San Andreas, SA Black, SA Blue, SA Plain, SA Exempt,
+                      North Yankton, eCola, Las Venturas, Liberty City,
+                      LS Car Meet, LS Panic, LS Pounders, Sprunk
+    BODY PARTS ...... Enter  ->  the Body Parts page (below)
+    RANDOMISE ....... Left / Right picks what, Enter rolls it:
+                      Colors = paint, second colour, finish, xenon, some neon
+                      Everything = colours, every body part, wheels, livery
+                      (add-on cars: colours + wheels, see Body Parts page)
+    RESET ........... Enter  ->  the car exactly as it was recorded
+
+    THE 22 COLOURS
+    Black, Graphite, Grey, Silver, White, WR Red, Red, Candy Red, Orange, Gold,
+    Yellow, Lime, Green, Racing Green, Mint, Cyan, Sky Blue, Blue, Navy, Purple,
+    Pink, Bronze
+
+
+════════════════════════════════════════════════════════════════════════════════
+  BODY PARTS PAGE
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Garage > Body Parts (Enter) lists every part slot THIS car has, for
+    example: Spoiler, Front / Rear Bumper, Side Skirts, Grille, Hood, Fenders,
+    Roof, Exhaust, Roll Cage, Suspension, Trunk, Engine Block, Seats, Steering
+    Wheel, Dashboard ... Add-on cars can name their own slots ("Canards",
+    "Wing" ...) and the page uses those names.
+
+    A PART SLOT ...... Left / Right: As recorded, Stock, then every part the car
+                       has (by name)
+    WHEEL TYPE ....... Sport, Muscle, Lowrider, SUV, Offroad, Tuner, Bike,
+                       High End, Benny's Original, Benny's Bespoke, Open Wheel,
+                       Street, Track  (picking one puts its first rim on)
+    RIMS ............. the rim, from the wheel type above
+    RANDOMISE PARTS .. Enter: every part slot, the wheel type and the rims
+                       random. The livery stays.
+
+    ⚠️  ADD-ON CARS
+        The editor can only show the parts an add-on car was RECORDED with.
+        Any other part (or Stock, when a part was recorded) can stay
+        invisible and leave a hole - in game every part works, it is only
+        the editor. So on an add-on car:
+        •  the help line of every part slot says so,
+        •  Randomise (Parts / Everything) leaves the body parts and the mod
+           livery as recorded and only rolls the wheels,
+        •  WR Automate Tuning Montage keeps the recorded parts (Guide 02).
+        Want other parts in the video?  Put them on in game, then record.
+
+    Back returns to WR Garage.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  CLEAN CARS
+════════════════════════════════════════════════════════════════════════════════
+
+    Cleaning is in  WR Options > WR World :  Clean Cars (0 - 15, how dirty every
+    car is) and Repair (dents, scratches, windows and lights fixed). Parts that
+    fell off in the recording (hood, doors, bumpers) stay off - the clip itself
+    has them missing.  Guide 17.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  The look goes onto the car the replay makes, so it is in your export
+       too. If the replay makes the car again (jumping back, starting an
+       export), the look goes straight onto the new car.
+    •  Use a normal GTA car to see every row do exactly what it says. Add-on
+       cars map their paint slots their own way (the second colour may colour
+       the headlight glass, xenon may do nothing).
+    •  A livery hides the paint: set Livery = Off to see Primary / Secondary.
+    •  Xenon colours show best at night: Lights = On, or set the time in
+       WR Options > WR Time & Weather.
+    •  Randomise = Everything, Enter, Enter, Enter ... Reset when you had enough.
+    •  Only the player's car (or the focused car) for now.
+    •  Paint liveries and some add-on part names ("Part 3 / 12") are not shown
+       in this version.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  A normal car: every row, Body Parts, wheels, Randomise, Reset, plate
+        text + style; saved with the project; WR Export and the stock export
+    ⚠️  Add-on drift cars: work, but their paint slots are mapped their own way
+    ➖  Motorbikes, boats, aircraft, many add-on cars

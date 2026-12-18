@@ -1,0 +1,190 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     EDITOR LOOK                                                            ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Make the Rockstar Editor yours: the WR look, 10 built-in fonts, colours from
+    a palette, header art, the timeline size, the language and the wallpaper.
+    The game itself draws it (built into the plugin) - not an overlay. Only
+    while the editor is open; the rest of the game looks stock.
+
+    Where ............ WR Options > WR Editor Look
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Ini .............. [Editor Look]
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THEME
+════════════════════════════════════════════════════════════════════════════════
+
+    DEFAULT ..... the stock Rockstar Editor. Only the Font changes.
+    WR .......... the WR look (Neon Glass): frosted glass menu with a neon pill
+                  on the selected row, one glass panel for the time + playback
+                  buttons, a slim timeline with a red played line, a glowing
+                  playhead, diamond markers and the WR header.
+    CUSTOM ...... every part your own: Header, Font, Timeline Size and the
+                  colours - on the WR look or the Default look (Base Look).
+
+    👉  Only the clip edit screen (where you edit markers) changes. The other
+        editor screens stay stock.
+    👉  WR <-> Custom changes right away. To or from Default: the next time the
+        editor opens.
+    👉  "Neon" (the name before v1.1.0) reads as Custom.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  FONT
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Editor Look > Font (live), or  Font =  in the ini.
+
+    Default ............ the original Rockstar Editor font
+    Chakra Petch ....... techy, clean
+    Spicy Rice ......... wild, chunky
+    Bagel Fat One ...... round, bubbly
+    Oswald ............. clean, condensed
+    Carter One ......... bold, playful
+    Ubuntu Mono ........ code style
+    Permanent Marker ... marker pen
+    Germania One ....... old-style blackletter
+    Kavoon ............. fat brush
+    Sriracha ........... handwriting
+
+    Every editor text uses it: menus, help line, headings, project info and
+    timeline clip names (not your own text clips or number fields). The fonts
+    are free Google Fonts built into the plugin (licences in
+    THIRD-PARTY-NOTICES.txt).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  COLORS   (Theme = Custom)
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Editor Look > Colors (Enter). Left / Right on a row picks  Built-in  or a
+    palette colour (WR Red, Hot Red ... Black). A custom hex from the ini shows
+    as #RRGGBB.  Default Colors  (Enter) puts the whole page back.
+
+    ── On the WR look ────────────────────────────────────────────────────────
+       GLASS ........ the frosted glass: menu, time + button panel, rail
+       SELECTION .... the neon pill around the selected row
+       BUTTONS ...... playback button glow, hover + pressed
+       ICONS ........ the playback button icons
+       TIME ......... the time above the playback buttons
+       TIMELINE ..... the played line + glowing playhead
+       MARKERS ...... the diamond markers (start + end included)
+       HELP BOX ..... the help line box
+
+    ── On the Default look ───────────────────────────────────────────────────
+       MENU TEXT .... row labels + values, the playhead marker
+       GREYED TEXT .. greyed rows, the played region
+
+    👉  In the ini, colours are RRGGBB hex without #  (E01234 = WR red).
+        Blank = the built-in colour.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HEADER   (Theme = Custom)
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Editor Look > Header Style / Header Motion (live), or the ini:
+
+        Header = Stock          ; Stock, WR, Meme, Retro, Cinematic
+        HeaderAnimated = ON     ; ON = animated, OFF = still picture
+
+    The logo at the top of the editor menu. Stock = the original R* EDITOR.
+    Default shows the stock header, WR the WR one.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TIMELINE SIZE
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Editor Look > Timeline Size (live), or  TimelineSize = 100  (50 - 300 %).
+
+    How big the clip timeline is: markers, clip start / end, playhead and the
+    bar. Left / Right steps 10 %. Icons grow around their point, so they stay
+    exactly on it, and every marker stays at its time. The WR rail grows up to
+    150 %; on the Default look only the icons grow.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  LANGUAGE
+════════════════════════════════════════════════════════════════════════════════
+
+    Where:  the editor front page (row  WR Language , Left / Right),
+            WR Editor Look > Language (live), or  Language =  in the ini.
+
+    27 languages + Auto:  English, Spanish, French, German, Italian, Portuguese,
+    Dutch, Finnish, Swedish, Indonesian, Polish, Turkish, Russian, Ukrainian,
+    Czech, Hungarian, Romanian, Greek, Chinese (Simplified), Chinese
+    (Traditional), Japanese, Korean, Thai, Hindi, Bengali, Arabic, Urdu.
+    Auto = your Windows language (English when it is not one of these).
+
+    WHAT FOLLOWS THE LANGUAGE
+    •  every WR row label and value, and the help line under the menu
+    •  the WR loading screen and the "Preparing clip" screen (from the next
+       time the editor loads)
+    •  the editor's own texts (menus, alerts, the Export screen) - only the
+       bottom-right button hints stay in the game language for now
+
+    👉  Feature names (WR Garage, WR Automate ...) stay as they are. The game's
+        own rows (Cameras, Edit Camera ...) follow GTA's language setting.
+    👉  Every language has its own font built in (Arabic and Urdu read right to
+        left). Where a WR font lacks a letter, the letter comes from Oswald.
+    👉  The translations are first drafts - native speakers, tell me what reads
+        wrong.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WALLPAPER
+════════════════════════════════════════════════════════════════════════════════
+
+    The picture behind the editor front page. Front page, last row
+    WR Wallpaper , Left / Right:  WR (default) · Drift · Inside · Canyon ·
+    Sunset · Rockstar (the game's own grey background).
+    Changes right away, saved in  [Editor Look] Wallpaper . A clip preview is
+    never covered.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK MENU KEY AND WR BUDDY
+════════════════════════════════════════════════════════════════════════════════
+
+    The last rows of WR Editor Look:
+
+    QUICK MENU KEY .... Enter, then press the new key - saved and working
+                        right away (Guide 18)
+    WR BUDDY .......... On / Off - the WR robot in a corner of the editor
+    BUDDY POSITION .... any corner or the middle of an edge
+    BUDDY SIZE ........ Small, Medium, Large, Huge
+    BUDDY HINTS ....... On = speech bubble, Off = he only moves
+    BUDDY CHATTY ...... Quiet, Normal, Chatty (Guide 19)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Font, Colors, Header, Timeline Size, Language, Wallpaper and Camera Speed
+       changed in the editor are saved back into their own ini lines about a
+       second after your last change.
+    •  The look switches on when the editor opens from the FiveM main menu.
+       Opened from a server (ESC > Rockstar Editor), the editor keeps the stock
+       look for that session.
+    •  Enabled = OFF  in  [Editor Look]  = the stock editor look.
+    •  Coming from v0.8.0 or older?  [Editor Look] replaces [Editor Theme].
+       Take the new ini.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  Themes, fonts, colours and headers, live switching, saved to the ini;
+        Timeline Size 50 - 300 %  (b3258, b3095, b3407, Windows 11)
+    ✅  Languages on b3095: German, French, Polish, Turkish, Russian menus;
+        Finnish + Russian help lines; loading screens
+    ➖  Other screen resolutions / UI scales; Timeline Size on the Default look

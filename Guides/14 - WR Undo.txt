@@ -1,0 +1,84 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR UNDO                                                                ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Ctrl + Z / Ctrl + Y in the editor. One small mistake should not mean redoing
+    half the project. WR Undo takes the editor back a step - camera moves,
+    blends, shakes, speed, effects, a marker you added or deleted - and Redo
+    brings it back.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HOW TO USE IT
+════════════════════════════════════════════════════════════════════════════════
+
+    CTRL + Z ................ Undo - the newest change on this clip goes back
+    CTRL + Y ................ Redo - the undo you just made comes back
+    (or Ctrl + Shift + Z)
+    WR UNDO ROW ............. second last row on every editor page (before Edit
+                              Camera / WR Options). Enter = undo. Shows how
+                              many steps are left.
+
+    The help line says what was undone / redone and how many steps are left:
+        Undone: marker added at 0:07.3. 3 more undo left (Ctrl + Z),
+        2 redo (Ctrl + Y).
+
+    👉  The keys work while you EDIT a clip with the game window in front - not
+        during an export, a WR Automate run or a Director take.
+    👉  After an undo / redo the playhead jumps back onto the marker the menu
+        is editing, so you can press Ctrl + Z several times in a row.
+    👉  An undo / redo that only changes WR Lights keeps the
+        playhead where it is. In the WR Lights Gizmo, Ctrl + Z / Ctrl + Y
+        work right on the page and one drag = one step (Guide 15).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHAT ONE STEP IS
+════════════════════════════════════════════════════════════════════════════════
+
+    ONE VISIT TO A MARKER ... everything you change on a marker (Cameras,
+                              Effects, Speed, Position, WR shake ...) until you
+                              go to another marker or leave the menu
+    ADDING A MARKER ......... one step (Ctrl + Z removes it again)
+    DELETING A MARKER ....... one step (Ctrl + Z brings it back with all its
+                              settings)
+
+    👉  A brand-new marker's first visit (the editor sets its camera) can be a
+        step of its own - press Ctrl + Z once more to remove the marker itself.
+
+    5 steps per clip, and 5 redos. A new change after an undo clears the redo
+    list (like every editor).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHEN THE HISTORY STARTS FRESH
+════════════════════════════════════════════════════════════════════════════════
+
+    •  You open another clip.
+    •  WR Automate or Director Mode rebuilt the timeline (undo that by running
+       it again, or Clear Timeline).
+    •  Clear Timeline (it can not be undone).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  5 steps back per clip.
+    •  Song / music settings, export settings and WR Options pages (time &
+       weather, editor look ...) are not part of the undo - only the clip's
+       markers.
+    •  The WR Automate Studio has its own UNDO / REDO buttons (same history).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3095: Ctrl + Z / Ctrl + Y, the WR Undo row, marker settings, adding
+        and deleting markers, the menu page updating right away
+    ➖  b3258 / b3407 for adding / deleting markers

@@ -1,0 +1,72 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     CAR LOOK PER MARKER                                                    ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    The car changes on a cut. Give a marker its own car look - from that marker
+    on the car wears it (new paint, livery, plate or body kit) until the next
+    marker with its own look. Great for beat-synced edits.
+
+    Where ............ marker menu > Cameras > WR Marker Options > Car Look
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Uses ............. the WR Garage rows (Guide 03)
+    Saved in ......... your project, like WR Blend and WR Shake
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK START
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Select the marker where the new look should start.
+    2.  Marker menu > Cameras > WR Marker Options (Enter).
+    3.  Select  Car Look  (the last row, shows On / Off) and press Enter.
+        The WR Garage page opens, titled  WR Marker Car Look .
+    4.  Change any row - paint, livery, plate, Body Parts, Randomise ...
+        The first row,  Marker Look , turns On by itself: the marker gets its
+        own look, starting as a copy of what the car shows there now.
+    5.  Back returns to WR Marker Options (Car Look now says On).
+    6.  Repeat on other markers, then play the clip.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HOW PLAYBACK WORKS
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Before the first marker with a car look, the car wears the clip's look
+       (WR Options > WR Garage, or as recorded).
+    •  At a marker with a car look the car switches to it - a hard cut - and
+       keeps it until the next marker with its own.
+    •  While WR Marker Car Look is open, the car shows the look you edit.
+    •  The export does exactly the same switches at the same markers.
+
+    ── THE MARKER LOOK ROW ───────────────────────────────────────────────────
+       ON ....... this marker has its own car look
+       OFF ...... no look of its own - the car keeps the look from before
+       RESET .... "from this marker on, the car is as recorded"
+                  (Marker Look stays On)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    👉  Beat-synced car swaps: markers on the beats, Randomise Colors or
+        Randomise Everything on each one.
+    👉  Only a new plate on a marker: open Car Look, Plate Text, done - the rest
+        stays as before the marker.
+    👉  Night shot halfway through? Car Look with Lights = On on that marker,
+        plus time + weather on the same marker (Guide 06).
+    •  The switch is a cut, not a fade.
+    •  The player's car only.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  5 marker looks in preview and in an export - the car switched at every
+        marker
+    ➖  Projects with several clips

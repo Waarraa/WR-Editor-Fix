@@ -1,0 +1,157 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR OPTIONS                                                             ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    The WR page inside the Rockstar Editor. Most WR tools live here.
+
+    Where ............ marker menu > last row  WR Options
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Ini .............. [Editor Time Weather] MenuRows = ON   (on by default,
+                       OFF removes every WR row from the editor menus)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HOW TO OPEN IT
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Open a clip in the Rockstar Editor (Edit).
+    2.  Select any marker on the timeline, so the marker menu shows.
+    3.  Scroll to the last row,  WR Options , and press Enter.
+    4.  Back (Backspace / B on a controller) returns to the marker menu.
+
+    👉  The help line under the menu always explains the row you are on.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE ROWS
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Options is a list of categories. Enter opens one, Back goes up again.
+    Every page ends with  WR Undo  (Guide 14) and  Edit Camera .
+    Everything changes live - you see it in the preview right away.
+
+    WR TIME & WEATHER .... Hour, Minute, Weather for every clip of the project
+                           Back to Recorded = what each clip was recorded with
+                           Remove Marker Weather (Enter twice) = every marker
+                           loses its own time & weather          > Guide 06
+
+    WR WORLD ............. Road Wetness, Car Lights, Clean Cars, Repair,
+                           Empty City, Tyre Marks                > Guide 17
+
+    WR CAMERA ............ Move Speed (x0.25 - x20), Camera Range (100 - 15000 m),
+                           Map Detail (Player / Camera), Up / Down Speed,
+                           Right / Left Speed (1 - 12), Safe Zones, Letterbox,
+                           Speedometer                           > Guide 09
+
+    WR GARAGE ............ tune the clip's car                   > Guide 03
+
+    WR LIGHTS ............ your own lights in the clip, the WR Lights page and
+                           the Gizmo                             > Guide 15
+
+    WR DIRECTOR .......... fly the camera live                   > Guide 07
+
+    WR AUTOMATE .......... the WR Automate Studio: the editor builds the camera
+                           edit, timeline strip, Drag onto markers > Guide 02
+
+    WR EDITOR LOOK ....... Theme, Font, Timeline Size, Header, Colors, Language,
+                           Quick Menu Key, WR Buddy             > Guides 08, 18, 19
+
+    WR CLEAR TIMELINE .... puts the clip back to a fresh one.
+                           Press Enter twice. Can NOT be undone.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHAT GETS SAVED, AND WHERE
+════════════════════════════════════════════════════════════════════════════════
+
+    ── Saved in WR_Editor_Fix.ini ────────────────────────────────────────────
+       About a second after your last change: Camera Speed, Header Style,
+       Header Motion, Font, Colors, Timeline Size and the WR Automate values.
+       Nothing else in the ini is touched.
+
+    ── Saved with your project ───────────────────────────────────────────────
+       WR Editor Fix\Projects\<project name>.json :  time + weather.
+       Back to Recorded = the recorded look again.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WR MARKER OPTIONS   (settings for ONE marker)
+════════════════════════════════════════════════════════════════════════════════
+
+    Where:  marker menu > Cameras > WR Marker Options (Enter)
+
+    TIME & WEATHER ...... for this marker                        > Guide 06
+    CAR LOOK ............ for this marker                        > Guide 04
+    FACE CAMERA ......... the camera frames the player by itself  (see below)
+    FREEZE + FREEZE FX .. Matrix Freeze                          > Guide 16
+    HIT FX .............. a one-shot camera hit at the marker:
+                          Whip Left / Right, Zoom Punch, Push In
+                          (rides on the marker's WR shake - a silent one is
+                          added when there is none)
+    FILM LOOK ........... Cinematic, Punchy, Washed, Moody, Dreamy,
+                          Black & White, Silver - sets the marker's Effects
+                          (saturation, contrast, vignette, brightness) in one pick
+    EVEN SPEED .......... the camera travels the WR Blend path at one steady speed
+
+
+════════════════════════════════════════════════════════════════════════════════
+  FACE CAMERA
+════════════════════════════════════════════════════════════════════════════════
+
+    While the marker plays, the camera frames the recorded player by itself and
+    follows - no placing. In a car it rides along with every drift and bump.
+
+    OFF ................. the marker's own camera (default)
+    FRONT ............... the face from the front, about 1 m (car: dashboard)
+    CLOSE ............... a tight close-up, about 0.6 m
+    LEFT / RIGHT SIDE ... the face in profile (car: driver window / passenger)
+    LOW HERO ............ from below, looking up - best on foot
+
+    ── Car rigs (ride on the car, also on a car standing still) ──────────────
+    DASH CAM ............ on the dashboard
+    DRIVER CAM .......... in the driver's seat
+    EXHAUST CAM ......... at the exhaust
+    WHEEL CAM ........... at a wheel
+
+    ── Body rigs (ride on the player every frame) ────────────────────────────
+    POV CAM ............. the eyes (in a car: the driver's view)
+    CHEST CAM ........... a chest-mounted action cam
+    SELFIE CAM .......... held out in front, looking back at the face
+    BACK CAM ............ over the shoulder
+
+    ── Special ───────────────────────────────────────────────────────────────
+    DROP CAM ............ the camera is let go like a dropped GoPro: it falls,
+                          tumbles, bounces and rests on the ground.
+                          Same in Play, scrub and export. Best with Blend None.
+    DOLLY ZOOM IN / OUT . the vertigo shot: the camera moves with the car while
+                          the zoom goes the other way - the car keeps its size,
+                          the world behind it stretches (In) or squeezes (Out)
+
+    👉  The marker's WR shake still goes on top (Handheld on a face shot looks
+        great). The camera cuts in at the marker and cuts to the next marker's
+        camera at the next marker. Saved with the project.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  WR Options only shows while a clip is open for editing (not in the
+       project list or the clip gallery).
+    •  WR rows missing?  Check  MenuRows = ON  in  [Editor Time Weather] ,
+       Enabled = ON  in  [WR Menus]  and that you are on
+       b3258, b3095, b3407 or b3889 (the log names your build).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  Every row, live, saving back to the ini - b3258, b3095, b3407
+    ✅  Face Camera: b3095 (drifting car + on foot), b3258 Front on foot
+    ✅  New camera rigs, Hit FX, Film Look, Even Speed: b3889
+    ➖  Face Camera on b3407

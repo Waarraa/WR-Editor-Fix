@@ -1,0 +1,226 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     CRASH FIXES AND REPORTS                                                ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    WR Editor Fix started as one crash fix and still is one first. What the
+    crash fixes do, the switches, the log, and exactly what to send when
+    something still crashes.
+
+    Ini .............. [Crash Fix]  (needs a relaunch)
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Log .............. plugins\WR Editor Fix\Logs\WR_Editor_Fix.log
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHAT THE CRASH FIX DOES
+════════════════════════════════════════════════════════════════════════════════
+
+    The Rockstar Editor crashes when it reads a custom asset (vehicle, MLO,
+    prop, ytyp) that the server already unloaded. The plugin catches that crash
+    safely and lets the editor keep running. A prevented crash may make a
+    custom prop look missing in the editor PREVIEW only - your clips and
+    exports are fine.
+
+    On top of that it fixes many specific crashes found from real logs and
+    dumps: exports on heavy servers (ERR_STR_INFO_2 / _3, ERR_GEN_MAP), clips
+    with a ped whose body never loaded, duplicate map archetypes, loading a
+    second clip, clips with more than 32 players, items with no name, the
+    game's clean-up walking a list that was never set up (yankee-alpha-may),
+    a freeze when a car part list looped on itself, and the NVE export freeze.
+
+    NEW IN v1.2.0
+        •  Clips from a server with add-on cars, opened from the main menu,
+           no longer load forever (a missing skeleton made a loop). The log
+           says "Prevented a freeze in the editor" once.
+        •  The safety net stays on for 5 seconds after an export ends, so
+           leaving the export screen is safer with other-build / server clips.
+        •  Server clips: a person whose body never got its bone list (a
+           server ped the main menu editor has no files for) no longer
+           crashes the clip (snake-zebra-idaho). The game is told the bone
+           is not there and skips it. Fixed on all 4 game builds.
+        •  Broken bike / car parts in exports: a part whose bone has no
+           parent is skipped instead of crashing or bending the whole car
+           (the root bone is never touched). Fixed on all 4 game builds.
+        •  The safety net keeps its empty stand-in table clean, so one
+           caught crash can not turn into a second one later.
+        •  A car or person with no bone list at all: every bone lookup gets
+           the game's own "no such bone" answer (carolina-glucose-purple).
+        •  Fire hoses and other ropes of a type the game does not know (a
+           server script's rope): the rope is left out of the picture
+           instead of crashing - drawing it, moving it and jumping around in
+           the clip (washington-solar-diet, lima-autumn-mexico).
+        •  Exporting the same clip a second time in one FiveM start: an
+           object whose model was thrown away on the reload is not built
+           (no endless catches, no crash at the export end).
+        •  A car tuning part that points to a part that is not there is
+           skipped (no false Export note).
+        •  More game instructions the safety net can step over (math
+           straight from memory, uranus-whiskey-wolfram).
+        •  Exporting a clip you opened before, or the same clip again: the
+           export loads the clip again and can leave a car, person or
+           object whose model is gone. The game still asked that model
+           for its files, its replay items and its update - a crash a few
+           seconds after the export (four-lion-four, burger-hawaii-
+           kentucky, artist-single-batman, carpet-shade-cup). Now that one
+           object is left alone - also in the editor's menus after the
+           export, where only these few fixes act.
+
+    ⚠️  It does NOT remove 100 % of editor crashes. Most crashes come from one
+        server's broken custom files, so fixes get built crash by crash, from
+        real reports.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  ONLY INSIDE THE EDITOR
+════════════════════════════════════════════════════════════════════════════════
+
+    Nothing is written into the game until the Rockstar Editor opens. At FiveM
+    start the plugin only reads its ini, shows the WR loading screens and waits.
+
+    FROM THE MAIN MENU ......... everything switches on while the editor loads
+    FROM A SERVER (ESC > R*) ... switches on as soon as the editor menu is up -
+                                 before any clip loads
+    WHILE YOU PLAY ............. nothing is switched on
+    SERVER AFTER THE EDITOR .... everything switches off again and the game's
+                                 own code is put back. The editor stays off for
+                                 that FiveM run - restart FiveM to edit again.
+
+    👉  Two parts act while you play, because recording happens in game:
+        WR Longer Recordings (on by default, Guide 21) sets the size of the
+        replay memory at FiveM start, and  [Recording] AllowCutsceneRecording
+        (opt-in, off by default).
+
+    ── WHAT THE LOG SAYS ─────────────────────────────────────────────────────
+       [EditorGate] waiting - nothing is written into the game ...
+           FiveM started, nothing on yet
+       [EditorGate] server connect - nothing armed while you play ...
+           you joined a server first
+       [EditorGate] the Rockstar Editor is open (...) - ... arms its editor tools
+           the editor opened (the reason in brackets says how it was noticed)
+       [EditorGate] editor tools armed.
+           the crash fixes and the editor tools are on
+       [EditorGate] server connect AFTER the editor - disarming ...  /  disarmed.
+           you joined a server after editing - everything off again
+       [EditorGate] the Rockstar Editor opened again after a server connect ...
+           restart FiveM to use the editor tools again
+
+    👉  No  editor tools armed.  line while you were in the editor?  Send the
+        log - that is a bug.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE SWITCHES   ([Crash Fix], need a relaunch)
+════════════════════════════════════════════════════════════════════════════════
+
+    ExceptionHandler = ON ...... the core crash fix. Leave it on.
+    InlineGuards = ON .......... extra checks right at the known crash spots
+    WholeGameProtection = ON ... ON = the safety net watches all game code
+                                 OFF = only the editor's own code. Either way only
+                                 while the Rockstar Editor is open.
+    GrowStreamingList = ON ..... adds room to the game's streaming lists when
+                                 they run full (ERR_STR_INFO_2 / _3, ERR_GEN_MAP)
+    NveExportFreezeFix = ON .... no "FiveM has stopped responding" when an
+                                 export starts with NVE (only with NVE.asi)
+    RemovedPartsFix = ON ....... its own switch: no crash on cars
+                                 with parts that were removed or never loaded
+    EmptyNameLookupFix = ON .... fixes an export crash on a clip with an item
+                                 that has no name
+
+    ── [Clip Loading]  MoreLoadingTime = ON ──────────────────────────────────
+       GTA waits 5 seconds for a car, person or prop that is slow to load in a
+       clip, then goes on without it. ON = it waits up to 20 seconds. For slow
+       PCs, slow disks and very big add-on files.
+
+    ── EVERY WR PART HAS ITS OWN SWITCH ──────────────────────────────────────
+       All switches in the ini are ON or OFF (1 and 0 still work). New ones:
+       [Editor Camera], [Editor World], [Editor Look], [WR Discord] and
+       [WR Menus]  ->  Enabled = OFF .  The log says which parts are off:
+       Switched OFF in the ini: ...
+
+    Removed for safety (off since v1.0.1, gone since v1.1.0):
+    [Vehicle Meta] SkipBrokenVehicleMeta, [Stuck Downloads] ReportStuckDownloads
+    / SkipStuckDownloads, [Logging] BrokenAssetsReport.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE LOG
+════════════════════════════════════════════════════════════════════════════════
+
+    WR Editor Fix\Logs\WR_Editor_Fix.log  -  everything the plugin did this
+    session, your game build, what was caught. You can keep it open in a log
+    viewer while you play.
+
+    •  The last 60 logs stay in  Logs\Old Logs , so a FiveM restart no longer
+       replaces the log of a crash.
+    •  The log names add-on files that did not load in your clip (file name +
+       server resource).
+    •  At SessionLog = 3 a line that repeats very often is written 20 times,
+       then once every 10 seconds as a summary - no more 100 MB logs.
+
+    ── NOTES IN THE LOG (plain words, once per session) ──────────────────────
+       Add-on content note ... the clip uses a car, person, outfit or part
+                               whose model is not loaded. The [Missing model]
+                               and [Add-on] lines say which one.
+       Export note ........... the safety net stepped in WHILE an export ran:
+                               that object can look broken in this video.
+                               Watch it - restart FiveM and export again if
+                               something looks wrong.
+       Server file note ...... a server data file broke while the clip loaded
+                               (the file is named). Save, restart FiveM before
+                               the next clip, tell the server owner.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  BROKEN FILES ON THE SERVER
+════════════════════════════════════════════════════════════════════════════════
+
+    If your log names a broken server file (a download that never finishes, a
+    broken vehicles.meta / carvariations.meta, a broken map / MLO / ytyp / ymap),
+    that file has to be fixed by the SERVER owner / developer. Send them the log
+    and the file name. Still crashing after their fix?  Send me the new logs.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  FOUND A NEW CRASH?   WHAT TO SEND
+════════════════════════════════════════════════════════════════════════════════
+
+    Use Discord, not GitHub Issues:  https://discord.com/invite/FKJ27bhqfJ
+    Open a support ticket there.
+
+    1.  THE CRASH DUMP - the .zip FiveM saves when it crashes (the crash window
+        tells you where).
+    2.  A SCREENSHOT of the crash window.
+    3.  THE WHOLE  WR Editor Fix\Logs\  FOLDER  (with  Old Logs  in it).
+
+    👉  Missing logs usually mean the crash can not be reproduced.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WINDOWS DEFENDER SAYS "TROJAN"?
+════════════════════════════════════════════════════════════════════════════════
+
+    A false alarm - the plugin changes the game's memory while it runs (like
+    every .asi), and the file is new and unsigned. Only download it from the
+    official GitHub release or the Discord.
+
+    Defender removed it?  Windows Security > Virus & threat protection >
+    Protection history > the entry > Actions > Restore / Allow on device.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  Every fix is built from a real crash; most were confirmed on the
+        reporter's own clip (ERR_GEN_MAP was not forced to happen again)
+    ✅  NVE: several sessions of 4 exports in a row
+    ✅  Editor-only switch-on on b3258, b3095, b3407
+    ➖  Crashes nobody reported yet
+    ✅  The v1.2.0 fixes on the real game code of all 4 builds (offline), a
+        server fire hose clip, and one server clip with 5000+ add-on files
+        exported 3 times in one FiveM start (b3258)
+    ➖  Every v1.2.0 fix on every reporter's own server clip

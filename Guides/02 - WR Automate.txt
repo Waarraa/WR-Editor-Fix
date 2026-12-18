@@ -1,0 +1,293 @@
+MADE BY WR | WARRAA_
+WR EDITOR FIX - CLOSED SOURCE. (c) Warraa / WR - ALL RIGHTS RESERVED.
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR AUTOMATE                                                            ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    The editor builds the camera edit for you.
+
+    Pick what to follow, press AUTOMATE, and WR Automate places the markers,
+    cameras, camera paths and shakes for the whole clip. The car stays in shot,
+    the cameras stay clear of walls, cars, peds and props. With a song it cuts
+    on the beat. Everything it makes is normal editor markers - change any of it
+    afterwards by hand, or by dragging cards onto the markers.
+
+    Where ............ WR Options > WR Automate   (or the Quick Menu slot, J)
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Ini .............. [WR Automate]   Enabled = ON  shows WR Automate + Clear
+                       Timeline.  Studio = ON  opens the Studio,
+                       Studio = OFF  the old menu rows (same settings).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK START
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Open a clip and select a marker.
+    2.  WR Options > WR Automate.  The WR Automate Studio opens above the
+        editor timeline (the timeline stays visible under it).
+    3.  Pick what to follow (Shots > Follow).
+    4.  Press AUTOMATE (or Enter).  The clip plays through once while WR
+        Automate reads it, the markers appear, then every camera is checked
+        for obstacles.
+    5.  When it shows Done, the Studio closes.  Press Play.
+
+    👉  The clip already has markers?  The first press asks - press again to
+        replace them, or turn on  Keep My Markers .
+    👉  Esc = close.  The Studio speaks the language you picked in
+        WR Options > WR Editor Look > Language.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HEADER BUTTONS
+════════════════════════════════════════════════════════════════════════════════
+
+    PRESETS ......... save the whole setup under a name, load it with one click
+                      (your song stays), delete old ones.
+                      Saved in  WR Editor Fix\Automate Presets\<name>.json
+    SURPRISE ME ..... a fresh mix of styles, patterns, openers, endings and
+                      world effects - then the run
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SHOTS TAB
+════════════════════════════════════════════════════════════════════════════════
+
+    FOLLOW .......... Main car  = the car the player drives (or, when nobody
+                                  drives, the car standing next to the player)
+                      Main ped  = the player
+                      Other car = another car in the clip. After the first run
+                                  the  Which Car  row lists the clip's cars
+                                  (colour, seconds, metres). Pick one, press
+                                  AUTOMATE again. Auto = the one there longest
+                                  that drives the most. Kept per clip.
+
+    LENGTH .......... Whole clip, Timeline (your start + end markers), 5 - 60 s.
+                      With a song: the song part is the length.
+
+    MARKERS ......... 3 - 30 camera points (without a song)
+
+    STYLE ........... Mixed, Orbit, Chase, Low, Drone, Story,
+                      Telephoto = long lens from far away, background squeezed
+                      Showcase  = the reveal: hero quarters, wheel + exhaust
+                                  close-ups, profiles, high shots, car rigs
+                                  (Driver / Dash / Exhaust / Wheel Cam).
+                                  Calm moves, works on a car standing still.
+
+    BLEND / CUT ..... WR Blend glides, Hard Cut cuts
+                      (Follow Car / New Angle / Pan With Car)
+
+    CUT PATTERN ..... Style (the Style's order)
+                      Clock Cuts  = a quarter turn round the car every cut
+                      Zoom Ladder = every cut a step closer, into the drop
+                      Mirror Cuts = left / right mirror pairs
+
+    SHOT VARIETY .... never the same shot twice in a row (on by default)
+    SPEED MATCH ..... fast car = low, close, wide lens; slow car = calm, wide
+    DRIFT MODE ...... while drifting: low in the smoke, door to door, chase,
+                      straight above - outside of the slide (on by default)
+    VERTICAL SAFE ... keeps the car inside a 9:16 crop for TikTok / Shorts
+    KEEP MY MARKERS . your own markers stay, WR Automate fills the gaps
+    EVEN SPEED ...... no song: the camera travels the WR Blend path at one
+                      steady speed (never more than ~0.75 s from the car)
+    SPEED RAMPS ..... no song: slow motion into the biggest moment, a bit faster
+                      on calm parts
+
+
+════════════════════════════════════════════════════════════════════════════════
+  CAMERA TAB
+════════════════════════════════════════════════════════════════════════════════
+
+    Shake (Auto / Off / a preset) · Distance · Height · Tilt (MAX / MIN degrees)
+    Checks (Off / On / Ground only / Keep visible)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  STORY TAB
+════════════════════════════════════════════════════════════════════════════════
+
+    ── START ─────────────────────────────────────────────────────────────────
+       None
+       Sky Drop ........ dives down from the sky
+       Wide Reveal ..... far and high, then closer
+       Behind Cover .... starts behind a wall or tree and slides out
+                         (a Wide Reveal when nothing is near)
+       Cut In .......... a close-up, then a hard cut into the edit
+
+    ── END ───────────────────────────────────────────────────────────────────
+       Ride Out ........ rides along (default)
+       Hero Freeze ..... a low hero shot that freezes 1.5 s and orbits
+       Drive Away ...... the camera stops, the car drives off
+       Hard Cut ........ a cut on the last beat
+       Drop Cam ........ the last camera is dropped like a GoPro, the car leaves
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TIMELINE TAB   (you direct it)
+════════════════════════════════════════════════════════════════════════════════
+
+    Put things on moments of your video. WR Automate uses them right there and
+    fills the rest.
+
+    1.  Pick a pin:  Shot · Shake · Speed · Freeze · Time · Weather · Paint ·
+        Cut · Hit
+    2.  Click the timeline to place it, pick its value below. Drag a pin to
+        move it, click it to change or remove it.
+    3.  With a song the pins snap to the beats and the drop is marked. Without
+        one, a marker moves exactly onto each pin.
+    4.  Press AUTOMATE.  Pins are saved per clip
+        (WR Editor Fix\Automate Pins\<clip>.json) - press AUTOMATE again for a
+        new mix and your pins stay.
+
+    RE-ROLL A PART .. press it, drag over a part of the timeline,
+                      RE-ROLL THIS PART - only that part is made again
+    LAST EDIT ....... every shot of the last run in order (cuts, slow motion,
+                      freezes, pinned shots, the drop)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE TIMELINE STRIP   (bottom of the Studio)
+════════════════════════════════════════════════════════════════════════════════
+
+    The clip as a strip: every marker as a dot, the playhead, the time, PLAY.
+
+    •  Click or drag on the strip  ->  the editor jumps there live.
+    •  PLAY  ->  plays the clip (and the song) from the playhead.
+    •  With a song: the waveform, the beats and the drops show on the strip.
+    •  + MARKER  (or M)  ->  a new marker at the playhead. The magnet button
+       snaps it to the nearest beat.
+    •  Left / Right arrow  ->  one beat back / forward (small step, no song).
+
+    ── MARKER PANEL ──────────────────────────────────────────────────────────
+       Click a marker dot: a panel lists everything on that marker - camera,
+       WR Shake, Hit FX, Face Camera, blend, speed, Car Look, time + weather,
+       film look, freeze and the WR Lights that start there.
+       •  X next to a row removes just that thing.
+       •  UNDO / REDO - every Studio change is one WR Undo step
+          (Ctrl + Z / Ctrl + Y work too).
+       •  The panel fades while you drag a card.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  DRAG ONTO MARKERS
+════════════════════════════════════════════════════════════════════════════════
+
+    Scroll the left side of the Studio down to  DRAG ONTO MARKERS .
+
+    HOW
+    •  Drop a card on a marker dot  ->  that marker gets it.
+    •  Drop it on empty space       ->  a new marker there, with it.
+    •  Click a card                 ->  it goes on the marker you picked last.
+
+    THE CARDS
+    WR CAMERA ....... WR Shake (Handheld, Walk, Run, Car, Helicopter, Earthquake,
+                      Drone, Boat, Shoulder Rig, Motorbike, Combat, Phone)
+                      Hit FX (Whip Left / Right, Zoom Punch, Push In)
+                      Face Camera (Front, Close, Left / Right Side, Low Hero,
+                      Dash / Driver / Exhaust / Wheel Cam, Drop Cam,
+                      POV / Chest / Selfie / Back Cam, Dolly Zoom In / Out)
+                      Blend (WR Blend, Hard Cut, No Blend, Glide 40 / 70 %,
+                      Even Speed) · Speed 5 - 200 %
+    WR GARAGE ....... car paint: As recorded + 22 colours
+    WR WORLD ........ Road (Dry ... Soaked), Car Lights (On / Full Beam / Off),
+                      Clean Cars (Clean / Dusty / Dirty), Empty City
+    TIME & WEATHER .. 9 times of day (Dawn ... Midnight), 15 weathers
+    WR LIGHTS ....... 13 light colours (a WR Light starts at that marker)
+    EFFECTS ......... Film Look (Cinematic, Punchy, Washed, Moody, Dreamy,
+                      Black & White, Silver), Freeze 1 / 1.5 / 2 / 3 s
+
+    👉  Everything is normal per-marker data - the same as setting it by hand
+        in WR Marker Options / WR Garage / WR Lights.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MUSIC TAB
+════════════════════════════════════════════════════════════════════════════════
+
+    Songs come from  plugins\WR Editor Fix\Music\  (mp3, wav, m4a, flac, wma).
+    Pick one - it shows as a waveform. Drag the red window to the part you want
+    (seconds, snaps to the beat, End follows the clip). Then Cut every, Volume
+    and the options:
+
+    ACCENT AWARE ........ big moves on strong beats, small drifts on weak ones
+    TEMPO FOLLOW ........ fewer cuts in quiet parts, more in the loudest
+    BUILD-UP ............ the cuts speed up through the last two bars into the drop
+    DROP ON THE ACTION .. moves the song so its drop lands on the clip's biggest
+                          moment (jump, drift, top speed) - when the song can
+    SKY DROP ............ the camera dives from the sky and lands on the drop
+    SIDECHAIN SHAKE ..... the view pumps on every beat
+    FREEZE ON THE DROP .. a Matrix freeze, one bar long, right on the drop.
+                          Every freeze in a song run is whole beats long, so the
+                          WR Export video stays on the beat. Play skips the bar.
+
+    USE THIS SONG ....... puts the chosen song part on the clip WITHOUT a WR
+                          Automate run. The strip shows beats and drops, you
+                          place markers yourself (+ MARKER / M, Left / Right =
+                          beat steps). Your markers stay.
+
+    👉  The clip's song also goes into your WR Export video when the Export
+        screen's  WR Music  row is On (default) - Guide 12.
+    👉  Beat FX (Vibe / Mix / Whip Pan / Push In / Glide / Speed / Zoom /
+        Shake Hit / Amount) works as before.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WORLD TAB
+════════════════════════════════════════════════════════════════════════════════
+
+    TIME OF DAY ......... Off (as recorded), Fixed (one hour), Mixed (changes
+                          between parts - tick which times may join)
+    WEATHER ............. Off, Fixed, Mixed. Needs WR Time & Weather on.
+    TIME DROP ........... night through the build-up, golden hour on the drop
+                          (no song: on the biggest moment)
+    WEATHER DROP ........ rain through the build-up, clears on the drop
+    PAINT DROP .......... the car's paint switches on the drop
+    TUNING MONTAGE ...... Off / Parts / Parts + Paint: the car starts stock and
+                          gets one WR Garage part per beat (the camera goes to
+                          each new part), the whole build lands on the drop.
+                          On an ADD-ON car the body parts stay
+                          as recorded and only wheels / paint change. The
+                          editor can only show the parts an add-on car was
+                          recorded with - any other part would leave a hole.
+                          Game cars get the full stock -> build montage.
+    LIGHTS .............. Car Glow (red under the car), Key Light (soft light
+                          from the camera), Drop Lights (coloured lights at the
+                          drop). A new run replaces them.
+    LIGHT ANIMATION ..... Static, Pulse, Flicker, Strobe (on the beat with a song)
+    FILM LOOK ........... one look for the whole edit, Mixed (a look per shot), or
+                          B&W to Colour (black and white until the drop)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  VEGAS PRO MARKERS
+════════════════════════════════════════════════════════════════════════════════
+
+    Every run writes its cuts to  WR Editor Fix\Automate Edits\<clip> <date>.csv
+
+    In VEGAS:  Tools > Scripting > Run Script...  >  pick
+    Import WR Automate Markers.cs  from that folder  >  pick the .csv.
+    Every cut becomes a marker at its time in the exported video.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Following other players on foot (and switching targets in one edit) is
+       not there yet.
+    •  Last edit is a shot list, not picture stills.
+    •  Studio texts are drafts in 26 languages - tell me on Discord if a word
+       reads wrong.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3889: every tab, AUTOMATE with and without a song, pins, re-roll,
+        presets, Drag onto markers, WR Export of the result
+    ✅  b3258 / b3095 / b3407: the Studio, AUTOMATE with a song, + MARKER,
+        Drag onto markers, UNDO, USE THIS SONG

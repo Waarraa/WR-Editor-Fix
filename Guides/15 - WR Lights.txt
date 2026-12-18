@@ -1,0 +1,165 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR LIGHTS                                                              ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Add your own lamps, spot lights and searchlights to a clip - like a film
+    crew at night. What you see in the editor is what the export gets, light
+    beams included.
+
+    Where ............ WR Options > WR Lights
+    Works in ......... the Rockstar Editor only (never in a game or on a server)
+    Saved in ......... your project  (WR Editor Fix\Projects\<project>.json)
+    Undo ............. Ctrl + Z / Ctrl + Y, right inside the Gizmo too
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK START
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Open a clip in the editor.
+    2.  Go to  WR Options > WR Lights .  The WR Lights page opens:
+        your lights on the left, the settings of the picked light on the right.
+    3.  Click  + Add Light .  The new light starts 4 m in front of the camera,
+        pointing where the camera looks.
+    4.  Change its settings (list below). You see every change right away.
+    5.  Press Play to watch it, or export with WR Export.
+
+    👉  TIP:  lights look best at night. Set the time first:
+              WR Options > WR Time & Weather > Hour 01
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MOVE AND TURN LIGHTS WITH THE MOUSE   (WR LIGHTS GIZMO)
+════════════════════════════════════════════════════════════════════════════════
+
+    Click  Move With Mouse  on the WR Lights page. A see-through page opens over
+    the game with every light of the clip.
+
+    ── MOVE  (default) ───────────────────────────────────────────────────────
+       •  Drag the X / Y / Z arrows to move the light.
+       •  Drag the square to slide it on the ground.
+       •  Hold Shift for small, exact moves.
+
+    ── ROTATE  (click ROTATE or press R) ─────────────────────────────────────
+       •  Drag the FLAT ring (TURN) to turn the light left / right.
+       •  Drag the UPRIGHT ring (TILT) to tilt it up / down.
+       •  Works on Spot and Searchlight. A Point light or a Track Spot shows a
+          short note instead (they can not be turned).
+
+    ── IN BOTH MODES ─────────────────────────────────────────────────────────
+       •  Drag the DOT at the end of the beam: the light aims where you drag.
+       •  Click a light to pick it.  Tab = next light.
+       •  Buttons:  Aim at the car  ·  Aim along the view  ·  Bring in front
+       •  Esc or DONE closes the page.
+
+    ── UNDO AND REDO ─────────────────────────────────────────────────────────
+       •  Ctrl + Z / Ctrl + Y work right inside the Gizmo page - no need to
+          close it first. Ctrl + Shift + Z = redo too.
+       •  One drag = one undo step, from the click to letting go. A whole
+          turn or move comes back in one Ctrl + Z, not in tiny pieces.
+       •  Aim at the car / Aim along the view / Bring in front = one step each.
+       •  Undoing a light keeps the playhead where it is (the timeline does
+          not jump back to the first marker).
+       •  The Gizmo page follows the WR language (Guide 08). Thai, Hindi,
+          Bengali, Arabic and Urdu show its light rows in English.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  LIGHT SETTINGS
+════════════════════════════════════════════════════════════════════════════════
+
+    TYPE ............ Point / Spot / Searchlight / Track Spot
+                      Point = shines all around like a bulb
+                      Spot = a cone in one direction
+                      Searchlight = a spot that sweeps around by itself,
+                                    like a police helicopter light
+                      Track Spot = always aims at the recorded car
+                                   (or the player on foot)
+
+    COLOUR .......... Warm, White, Cool, Sunset, Red, Orange, Yellow, Green,
+                      Cyan, Blue, Purple, Pink, WR Red
+
+    BRIGHTNESS ...... 1 - 200 %
+                      Night scenes need far less: 20 - 50 % for a soft light
+
+    RANGE ........... metres  -  how far the light reaches
+
+    CONE ............ 10 - 80 degrees  (Spot / Searchlight)
+                      10 = narrow beam, 80 = wide flood
+
+    SHADOWS ......... Off / On  -  things in the light cast shadows
+
+    FOG BEAM ........ Off / Low / Medium / High
+                      A visible beam in the air - best at night or in fog
+
+    ATTACH .......... World / Camera / Player / Car
+                      World = stays where you put it
+                      Camera = moves with the camera
+                      Player / Car = follows the recorded player or their car
+
+    SHOW FROM ....... the clip start or a marker  -  the light shows from here
+    SHOW UNTIL ...... a marker or the clip end    -  ... until here
+    FADE ............ Off / seconds  -  fades in and out
+
+    ANIMATION ....... Static / Pulse / Flicker / Heavy Flicker / Strobe /
+                      Beat Pulse / Beat Strobe
+                      Beat Pulse and Beat Strobe hit on the beat of your
+                      WR Automate song
+
+    MOVE HERE ....... Enter  -  the light jumps to where the camera is now
+    GRAB ............ Off / On  -  the light rides with the camera while you fly
+    PRESET .......... load a saved look, or  Save New...  to save this look
+    DELETE LIGHT .... Enter twice
+
+    Light presets are saved in  WR Editor Fix\Light Presets\  as .json files.
+    Rename a file to rename the preset. Share them freely.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD SETUPS
+════════════════════════════════════════════════════════════════════════════════
+
+    🚓  POLICE CHASE
+        Searchlight · Attach Car · Move Here from above the car · Cone 15 - 20
+        Fog Beam Medium · Brightness 120 % · at night
+
+    🎤  STAGE / CLUB
+        Two searchlights in different colours (Cool + Red) · Attach World
+        pointed at the car from both sides
+
+    🌙  SOFT NIGHT LIGHT
+        Point · Colour Warm · Brightness 30 % · Attach Camera
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Searchlights move with the CLIP TIME: playing again, scrubbing and the
+       export always show them at the same place.
+    •  The game draws shadows for at most 8 lights at a time. A bigger Range
+       helps a light get one.
+    •  Fog Beam needs some haze or darkness. At noon on a clear day the beam is
+       faint.
+    •  Lights attached to a Player / Car hide while that player or car is not
+       in the clip.
+    •  [Scene Lights] Page = OFF  in  WR_Editor_Fix.ini  brings back the old menu
+       rows instead of the WR Lights page.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+                                         b3095    b3258    b3407    b3889
+    Lights, beams, attach, export ....    ✅       ➖       ➖       ✅
+    Lights page, Gizmo MOVE, Track Spot   ➖       ➖       ➖       ✅
+    Gizmo ROTATE .....................    ➖       ➖       ➖       ✅
+    Gizmo Ctrl + Z / Ctrl + Y ........    ➖       ➖       ➖       ✅
+
+    ✅ tested and works    ➖ not tested yet
+    Not tested yet: 10+ lights with shadows at once.

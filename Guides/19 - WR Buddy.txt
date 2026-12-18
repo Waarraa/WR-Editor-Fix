@@ -1,0 +1,88 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR BUDDY                                                               ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Your little editing buddy. Editing alone at 3 AM? Not anymore. WR Buddy is
+    a little WR robot in a corner of the editor: he breathes, blinks, looks
+    around, dances, sneezes, glitches - and says something at the right moment.
+
+    Where ............ editor front page (under WR Language) and
+                       WR Options > WR Editor Look
+    Ini .............. [WR Buddy]
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHERE HE SHOWS
+════════════════════════════════════════════════════════════════════════════════
+
+    Everywhere in the editor: the WR launch screen, the menus, the clip loading
+    screen, while you edit and while you export. He hides when you leave the
+    editor.
+
+    •  CLICK-THROUGH: every click on him goes to the editor - he never takes
+       clicks or the focus.
+    •  NEVER IN AN EXPORT: he is WR Editor Fix's own window over the game.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHAT HE REACTS TO
+════════════════════════════════════════════════════════════════════════════════
+
+    OPEN THE EDITOR ........... says hi (morning, day, evening or late night)
+    PROJECTS .................. new / load / close / save / quit
+    OPEN A CLIP ............... comments while it loads; tells you when a clip
+                                from another game build opens
+    PLACE MARKERS ............. your 1st, 5th, 10th, 25th, 50th and 100th
+                                marker - and when you delete a lot
+    UNDO / REDO ............... "Oops? Ctrl + Z has your back."
+    WR PAGES .................. something to say about Automate, Garage, Lights,
+                                World, Time & Weather, Director, Shake, Camera ...
+    WR AUTOMATE ............... commentates the whole build (yes, a siren)
+    EXPORT .................... start, 25 / 50 / 75 / 90 %, falls asleep on long
+                                ones, cheers when it is done
+    QUICK MENU ................ notices that too
+    NOTHING FOR A WHILE ....... gets bored, then sleepy
+
+    Between those he does his own thing: fidgets, dances, tips, random lines.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SETTINGS
+════════════════════════════════════════════════════════════════════════════════
+
+    WR BUDDY .......... On (default) / Off
+    BUDDY POSITION .... Top Left, Top Center, Top Right, Middle Left,
+                        Middle Right, Bottom Left, Bottom Center,
+                        Bottom Right (default)
+    BUDDY SIZE ........ Small (default), Medium, Large, Huge
+    BUDDY HINTS ....... On (default) = speech bubbles / Off = he only moves
+    BUDDY CHATTY ...... Quiet, Normal, Chatty (default)
+
+    Every change works right away and is saved.
+
+    ── INI ([WR Buddy]) ──────────────────────────────────────────────────────
+       Enabled = ON ...... OFF = off
+       Position = BR ..... TL, TC, TR, ML, MR, BL, BC or BR
+       Size = Small ...... Small, Medium, Large or Huge
+       Hints = ON ........ ON = speech bubbles, OFF = he only moves
+       Chatty = Chatty ... Quiet, Normal or Chatty
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  He never repeats a line he just said, and each reaction has a short
+       cooldown, so he never spams.
+    •  His lines are English for now; the WR languages come later.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3407 + the testers on b3258 / b3095 / b3407

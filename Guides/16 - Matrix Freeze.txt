@@ -1,0 +1,98 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     MATRIX FREEZE                                                          ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Stop time, keep the camera moving. The bullet-time shot: at a marker the
+    whole world STOPS (the car mid-drift, smoke in the air, other cars, people)
+    while the camera keeps flying round the frozen moment. Then the clip plays
+    on from exactly where it stopped.
+
+    Where ............ marker menu > Cameras > WR Marker Options > Freeze
+    Works in ......... the Rockstar Editor only
+    Shows in ......... WR Export videos (and the Freeze preview)
+    Saved in ......... your project
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK START
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Open a clip and go to the marker where time should stop
+        (no marker there yet?  Press M during playback to add one).
+    2.  Marker menu > Cameras > WR Marker Options (Enter).
+    3.  Go down to  Freeze  and pick a length with Left / Right
+        (0.5 - 5 s of video).  Off = no freeze at this marker.
+    4.  Two more rows appear under it:  Freeze Camera  and  Freeze Sound .
+    5.  Press Enter on any Freeze row - the camera move plays as a preview.
+    6.  Export with WR Export. The video gets longer by the freeze
+        (a 2 s freeze on an 18.6 s clip = a 20.6 s video).
+
+    👉  QUICK FIRST TRY:  a drift moment, Freeze 2 s + Orbit Right, export.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE ROWS
+════════════════════════════════════════════════════════════════════════════════
+
+    FREEZE .......... Off / 0.5 / 1 / 1.5 / 2 / 3 / 4 / 5 s
+                      how long the world stands still, in seconds of video
+
+    FREEZE CAMERA ... the camera move while time stands still:
+                      Orbit Left / Right = one full circle round the car or
+                                           player, back where it started
+                      Orbit Close ...... spirals in to about half the distance
+                                         and back out
+                      Arc .............. swings about 50 degrees to the side
+                                         and back
+                      Push In .......... moves straight in and back
+                      Still ............ a freeze frame, the camera stops too
+                      Walk Around ...... the orbit as if someone walks round the
+                                         car with a camera in hand
+
+    FREEZE FX ....... Off / Light Sweep / Photo Flash / Sweep + Flash
+                      Light Sweep = a light bar glides over the frozen car
+                      Photo Flash = a camera flash pops as the world stops
+                      Best at dusk / night.
+
+    FREEZE SOUND .... Mute = the sound fades out, silence, then it comes back
+                             where it stopped
+                      Hold = the last moment's sound hangs and slowly fades -
+                             the classic time-stop sound
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  ONLY IN WR EXPORT VIDEOS. Normal editor playback runs on real time and
+       plays straight through a freeze - use Enter on the Freeze row to see
+       the move. EVE or the stock export do not freeze.
+    •  Motion blur works with it: the frozen world stays sharp and the orbiting
+       camera smears it like a real camera move.
+    •  Every camera move ends where it started, so the clip carries on with no
+       jump.
+    •  The orbit keeps clear of walls, buildings, trunks, cars and props - it
+       comes in closer instead of flying through.
+    •  Tree crowns, bushes and leaves have no collision in GTA. If the orbit
+       goes through a tree, try Orbit Right or Arc, or move the camera closer.
+    •  For a classic bullet-time look, set the marker's camera 4 - 8 m from the
+       car first (a wide drone shot makes a huge orbit).
+    •  Freezes in a WR Automate song edit stay on the beat: whole beats long,
+       the cuts after it move. Play skips the frozen bar.
+    •  One freeze per marker; a clip can have as many as it has markers.
+    •  With motion blur, Freeze Sound only applies to exports without blur.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3095 + b3258: every Freeze Camera move in the preview; WR Export with
+        and without motion blur; Freeze Sound Mute + Hold; saved with the
+        project; sound after the freeze in sync
+    ✅  Walk Around, Freeze FX, freezes on the beat (b3889)
+    ➖  b3407; several freezes in one clip; projects with several clips

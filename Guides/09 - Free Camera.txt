@@ -1,0 +1,140 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     FREE CAMERA                                                            ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    No leash, no collision, any zoom, any speed. The stock free camera gets
+    pulled back when it flies too far, bumps into walls and cars, stops zooming
+    at about 10 - 100 degrees and flies slowly. WR Editor Fix removes each
+    limit - each one on its own switch, all on in the shipped ini.
+
+    Where ............ WR Options > WR Camera   (and the ini)
+    Ini .............. [Editor Camera]  -  reloads LIVE: edit, save, it applies
+                       within a second, no relaunch
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE SWITCHES   ([Editor Camera])
+════════════════════════════════════════════════════════════════════════════════
+
+    Enabled = ON
+        The main switch. OFF = every camera option in this part is off.
+
+    UnlimitedCameraDistance = ON
+        No leash: the camera is not pulled back when it flies far from the
+        subject.  MaxCameraDistance  = the new limit in metres (default 1000).
+
+    UncapZoom = ON
+        Zoom past the stock ~10 - 100 degrees.
+        ZoomMinFov / ZoomMaxFov  (default 1 - 130).
+
+    DisableCameraCollision = ON
+        The camera goes through anything: walls and the map, the car or ped it
+        is attached to or looking at, and objects between two markers (no
+        "Unable to apply camera blend due to object collision" jump).
+
+    FreeCamMoveSpeed = ON
+        Faster free camera:  FreeCamMoveSpeedMultiplier  (1.0 = stock,
+        3.0 = 3x, about 0.25 to 20).
+
+    👉  Every switch checks the game's real values before changing anything,
+        and puts them back the moment you set it to OFF.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WR CAMERA PAGE   (WR Options > WR Camera, live)
+════════════════════════════════════════════════════════════════════════════════
+
+    MOVE SPEED ....... x0.25 - x20, saved into FreeCamMoveSpeedMultiplier
+    CAMERA RANGE ..... 100 - 15000 m (the whole map) - how far the free camera
+                       may fly from the player. Saved into MaxCameraDistance.
+    MAP DETAIL ....... Player = the game's own way (default)
+                       Camera = the world loads in full detail around the free
+                       camera instead (preview + WR Export). Tested at 3 km: the
+                       hills got their full trees back. Back to Player if the
+                       editor gets slow while the camera flies far.
+    UP / DOWN SPEED .. how fast a controller turns it (1 - 12)
+    LEFT / RIGHT SPEED how fast a controller turns it (1 - 12)
+
+    ── OVERLAYS ──────────────────────────────────────────────────────────────
+    SAFE ZONES ....... Off, TikTok, Shorts, Reels, 4:5, 1:1
+                       Framing guides for vertical video: the 9:16 crop that app
+                       shows, its buttons + caption areas tinted red, plus
+                       rule-of-thirds lines. ONLY on your screen, never in an
+                       export.
+    LETTERBOX ........ Off, 2.39:1 Cinema, 2.00:1, 1.85:1
+                       Black cinema bars. Shown while editing AND burned into
+                       every WR Export video.
+    SPEEDOMETER ...... Off, km/h, mph
+                       A speed gauge of the recorded car (the player on foot),
+                       bottom right. Shown while editing AND in every WR Export
+                       video.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  BLOCKED CLIPS AND CUTSCENES   (need a relaunch)
+════════════════════════════════════════════════════════════════════════════════
+
+    [Recording] AllowCutsceneRecording = ON         (off by default)
+        The Rockstar Editor keeps recording while a real GTA V cutscene plays
+        or loads (for example one a server script starts). Normally recording
+        stops and the clip fails with "Clip must be at least longer than 3
+        seconds". It changes one GTA V recording check, never FiveM's code.
+        Scripts that block recording on purpose still work.
+        b3258, b3095 and b3407 only (not on b3889 for now).
+
+    [Editor Camera] FirstPersonCameraUnlock = ON    (off by default)
+        WR FIRST PERSON CAMERA UNLOCK. Clips recorded in first person normally
+        keep that view and grey out the Cameras menu. On = the Cameras menu and
+        the free camera work on those clips.
+
+    [Editor Camera] CutsceneCameraUnlock = ON       (off by default)
+        WR CUTSCENE CAMERA UNLOCK. The same for clips recorded during a
+        cutscene or with the camera locked ("You cannot edit camera properties
+        as this clip contains a blocked cutscene").
+
+    👉  The old switch  FreeCameraOnBlockedClips = ON  turns both unlocks on.
+    •  Recording does not continue while a script camera flies over the
+       cutscene (a server's own cutscene camera tool).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  NO SEEK FREEZE   ([Editor Playback], needs a relaunch)
+════════════════════════════════════════════════════════════════════════════════
+
+        NoSeekStall = ON         ; on by default
+        NoSeekStallWaitMs = 100  ; longest wait after a seek, in ms
+
+    After every seek, cut or marker move the stock editor waits until the whole
+    game has finished streaming - on a busy server about 7 s every time. With
+    NoSeekStall it waits at most NoSeekStallWaitMs and plays on; anything still
+    loading pops in a moment later. Exports always keep the full wait, so the
+    video is fully loaded.
+
+    Too much popping in?  Raise the wait (6600 = stock) or set NoSeekStall = OFF.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Rockstar Editor+ (RE+) is not supported. If it is installed anyway with
+       its own distance / zoom unlock on, WR Editor Fix skips its own two so
+       they do not fight (the loading screen shows OTHER PLUGIN on those rows).
+       Crashed or froze?  Remove RE+ and test again before reporting.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  Every switch on b3258 and b3095
+    ✅  No seek freeze on one big server (225+ seeks)
+    ✅  Cutscene recording + blocked clips (b3258, b3095)
+    ✅  First Person Camera Unlock, Safe Zones, Letterbox (2560x1440 export),
+        Speedometer on b3889
+    ➖  No seek freeze on other servers; Cutscene Camera Unlock clips;
+        script cameras over a cutscene (known not to work)

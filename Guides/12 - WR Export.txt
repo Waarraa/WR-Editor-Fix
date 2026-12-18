@@ -1,0 +1,305 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR EXPORT                                                              ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    The editor's export, done properly. The stock export is stuck at 1920x1080,
+    uses a tiny bitrate, leaves ReShade out and has no motion blur. WR Export
+    keeps the editor's Export button, frames and timing, and writes the video
+    itself:
+
+    •  HEVC, H.264 or AV1 on your graphics card (NVIDIA / AMD / Intel)
+    •  Constant quality (CQP) like OBS, or a real bitrate
+    •  Any size: Screen, 1440p, 4K - no 1920x1080 cap
+    •  Your ReShade look in every frame
+    •  Real camera motion blur
+    •  Any frame rate: 24, 30, 60, 120, 23.976, 29.97, 59.94 ...
+    •  Presets + your own (Save Preset)
+    •  Your own watermark - or none, plus your own logo on the whole video
+    •  WR Music: the clip's WR Automate song in the video
+    •  File size targets (10 - 500 MB) for Discord
+
+    Default .......... on
+    Game builds ...... b3258 · b3095 · b3407 · b3889
+    Settings ......... WR_Export_Settings.ini (next to WR_Editor_Fix.ini) - read
+                       again at EVERY export start - and the WR EXPORT rows in
+                       the editor's Export screen, which save straight into it
+    Upscaler ......... works next to GTAV Upscaler 1.14.x (see below)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUICK START
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Edit your project as always.
+    2.  Project menu > Export.  The Export screen has the WR EXPORT rows under
+        the game's own ones.
+    3.  Pick a Preset (or set the rows yourself) and press Export.
+    4.  Type the video name in the game keyboard, Enter - the export runs.
+
+    ── WHERE IS MY VIDEO? ────────────────────────────────────────────────────
+       WR_<the name you typed>.mp4  (spaces become _)  in:
+           C:\Users\<your name>\Videos\WR Exports
+       (or your OutputFolder). An older video is never overwritten: the next
+       one gets (2), (3) ...
+       The Export screen shows the exact folder: put the cursor on the Export
+       row and read the info panel. The log says it too:
+           [WR Export] export -> <folder>\WR_<name>.mp4
+
+    👉  The log line  [WR Export] armed: exports go to ...  shows WR Export is
+        on. It appears when the Rockstar Editor opens (also from a server).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  THE EXPORT SCREEN - WR EXPORT ROWS
+════════════════════════════════════════════════════════════════════════════════
+
+    Left / Right changes a row, the right side explains it, every change is
+    saved into WR_Export_Settings.ini at once.
+
+    PRESET .......... Fast, Medium, Slow, Super Slow, your own
+    SAVE PRESET ..... Enter: every row saved as a new preset ("My Preset 1" ...)
+    RESOLUTION ...... Screen, 720p, 1080p, 1440p, 4K  (aspect kept;
+                      Screen = exactly what the game renders)
+    CODEC ........... HEVC = same picture, 30 - 50 % smaller than H.264
+                      AV1  = smallest files (needs RTX 40 / 50, RX 7000 or Arc,
+                             and an editor that opens AV1)
+                      H.264 (CPU) with Encoder = CPU
+    ENCODER ......... Graphics Card (NVENC / VCN / Quick Sync, shown by name)
+                      or CPU (H.264 only, slower)
+    VIDEO QUALITY ... CQP 10, 15, 18, 22, 28  (lower = better + bigger)
+                      Bitrate Auto, 60, 120, 200 Mbps
+                      10, 25, 50, 100, 500 MB File = the video lands just under
+                      that size, sound included (for Discord)
+    FRAME RATE ...... 24, 25, 30, 50, 60 (default), 120, 23.976, 29.97, 59.94
+    MOTION BLUR ..... Off, 4, 8, 16, 32, 64 samples
+    BLUR SHUTTER .... 0.25, 0.5 (Film), 0.75, 1 (Max) - how long the streaks are
+    BLUR SHAPE ...... Soft (smoother) / Even
+    RESHADE ......... On / Off - your ReShade preset in the video
+    SOUND ........... On / Off - Off = no audio track at all
+    WR MUSIC ........ On (default) / Off - the clip's song mixed into the sound
+
+    👉  The game's own Frame Rate and Bit Rate rows are hidden while WR Export
+        is on - WR decides.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  PRESETS
+════════════════════════════════════════════════════════════════════════════════
+
+    FAST ........ no motion blur, CQP 18, sound on - normal export speed
+    MEDIUM ...... 8 samples, film shutter, CQP 18, sound on - about 9x the time
+    SLOW ........ 16 samples, film shutter, CQP 15, sound on - about 17x
+    SUPER SLOW .. 32 samples, film shutter, CQP 15, sound on - about 33x
+
+    Presets are .json files in  plugins\WR Editor Fix\Export Presets\  - the
+    file name is the preset name.
+    •  Your own: Export screen > Save Preset > type a name > Enter. The same
+       name again = updated.
+    •  Or copy a .json in that folder and rename it.
+    •  The preset you picked last is remembered ([Video] Preset).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  QUALITY: CQP OR BITRATE
+════════════════════════════════════════════════════════════════════════════════
+
+    CQP ......... every frame gets the same quality, the file size follows the
+                  picture - what most creators use in OBS. Graphics card
+                  encoders only (with Encoder = CPU the bitrate is used).
+    BITRATE ..... you pick the average data rate, so you know the size:
+                  Mbps x 7.5 = MB per minute (100 Mbps = about 750 MB a minute)
+    AV1 ......... has its own quality scale - WR converts your CQP, so CQP 18
+                  means about the same in every codec
+
+    The log proves which one ran:
+        [WR Export] the encoder reports: rate control constant QP, QP 18
+
+
+════════════════════════════════════════════════════════════════════════════════
+  RESOLUTION AND 4K
+════════════════════════════════════════════════════════════════════════════════
+
+    Screen  exports exactly what the game renders (2560x1440 on a 1440p
+    monitor). A bigger Resolution upscales: bigger file, no new detail.
+    For REAL 4K detail let the game render 4K: NVIDIA DLDSR or AMD VSR, game at
+    3840x2160, Resolution = Screen  (Guide 13).
+
+    👉  YouTube gives 1440p and 4K uploads a better encode than 1080p.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  RESHADE
+════════════════════════════════════════════════════════════════════════════════
+
+    The stock export copies the picture before ReShade draws. With ReShade on,
+    WR Export has ReShade draw into every exported frame - the video looks like
+    your game. With motion blur, ReShade runs on every sample before the blend,
+    so sharpening and film grain stay crisp.
+
+    ⚠️  Only ReShade WITH FULL ADD-ON SUPPORT works (download it from
+        reshade.me). The standard download is not supported.
+        Check: "WR Editor Fix" shows in ReShade's Add-ons tab. Many FiveM packs
+        (QuantV for example) already use this version.
+
+    ReShade costs some export speed: it runs for every rendered frame.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MOTION BLUR
+════════════════════════════════════════════════════════════════════════════════
+
+    Every video frame = the average of Motion Blur samples (game frames a tiny
+    step apart in time, like a camera shutter). The blend is done in linear
+    light on the graphics card, like a real exposure.
+
+    BLUR SHUTTER .. how long the streaks are. 0.5 = the film look. Does NOT
+                    change the export time.
+    BLUR SHAPE .... Soft (default) = the middle counts most, wheels blur into a
+                    smooth disc.  Even = every sample the same.
+
+    👉  While it renders, your screen shows the last finished frame. Normal.
+
+    ── HOW LONG WILL IT TAKE? ────────────────────────────────────────────────
+       export seconds = video seconds x fps x samples / 60
+                        (+ a quick sound pass when Sound is on)
+
+       10 s at 60 fps,  8 samples ...... 80 s
+       10 s at 60 fps, 16 samples ...... 160 s
+       10 s at 30 fps, 16 samples ...... 80 s
+       10 s at 60 fps, 32 samples ...... 320 s (about 5 min)
+
+       The log shows the real speed every 2 s:
+           [WR Export] speed: 3.5 video frames/s from 54.0 game frames/s ...
+       The encoder is never the slow part - the game rendering the extra
+       frames is.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SOUND AND WR MUSIC
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Sound On = the game's sound as AAC. Sound Off = no audio track.
+    •  MOTION BLUR + SOUND IN ONE EXPORT ([Audio] BlurSound = ON, default):
+       the one Export press runs the project twice - fast for the sound, then
+       the blur video with that sound in it. One progress bar (fast first,
+       then slower). Multi-clip projects, slow motion, Matrix Freeze and the
+       watermark all stay in sync.
+    •  WR MUSIC ([Audio] WRMusic = ON, default): when the clip has a WR Automate
+       song (an AUTOMATE run with a song, or USE THIS SONG), that part of the
+       song is mixed into the sound - in sync, at the editor's music volume.
+       The log says:  [WR Export] WR Music: 40.2 s of the song in the video
+    •  WR Letterbox + WR Speedometer are drawn into the video when on (Guide 09).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GTAV UPSCALER (PUREDARK) 1.14
+════════════════════════════════════════════════════════════════════════════════
+
+    GTAV Upscaler 1.14.x puts its own hook on the same game function WR Export
+    uses for its clock. WR Export now chains after it, so both run:
+    Frame Rate and Motion Blur work again next to the upscaler.
+
+    The log says:
+        the frame time function is shared with GTAVUpscaler.asi -
+        WR chained after its hook, both run
+
+    •  Checked again at every export start. If another plugin takes the
+       function away again, motion blur turns off for that export and the log
+       says why - no crash.
+    •  GTAV Upscaler 1.11 was fine all along.
+    •  Known: GTAV Upscaler 1.14.1 itself can freeze FiveM at start-up
+       ("pre-gameload"), before WR is even loaded. Close FiveM fully and start
+       it again.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  EXPORT WATERMARK   (in WR_Editor_Fix.ini)
+════════════════════════════════════════════════════════════════════════════════
+
+    Every Rockstar Editor export starts with a watermark in the top-left corner.
+
+        [Export Watermark]
+        Watermark = WR
+        Line1 =
+        Line2 =
+
+    WR (default) ... "Change me inside .ini" / "- WR Editor Fix By Warraa_"
+    Custom ......... your own two lines (Line1, Line2)
+    Stock .......... Rockstar's own: R* logo, Social Club name, project name
+    Off ............ no watermark at all
+
+    •  Works for WR Export AND the stock export.
+    •  WR, Custom, Off and the lines are read again at every export.
+    •  To or from Stock needs a FiveM restart (the logo is picked when the
+       editor opens).
+    •  Editor opened from a server: your text works, the R* logo stays.
+
+    ── YOUR OWN LOGO ON THE WHOLE VIDEO ──────────────────────────────────────
+        Logo = my_logo.png      ; in plugins\WR Editor Fix\ or a full path
+        LogoCorner = BottomRight ; TopLeft / TopRight / BottomLeft / BottomRight
+        LogoSize = 10           ; 3 - 40, % of the video height
+        LogoOpacity = 85        ; 5 - 100
+        LogoMargin = 3          ; 0 - 20, % of the video height
+
+       PNG (transparency kept), JPG or BMP. Drawn after ReShade and after the
+       motion blur, so it stays sharp. WR Export only. Read at every export.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  [WR Export] Enabled = OFF  in WR_Editor_Fix.ini = the stock export
+       (needs a relaunch).
+    •  EVE is not supported. If it is still installed and on, WR Export stands
+       aside (two exporters at once can crash) and the loading screen warns.
+    •  Videos are tagged BT.709 (HD colour standard) - no shifted colours.
+    •  Cancel an export (Back) and WR deletes the half-written video.
+    •  Every setting in WR_Export_Settings.ini is explained inside the file.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHEN SOMETHING GOES WRONG
+════════════════════════════════════════════════════════════════════════════════
+
+    NO WR EXPORT ROWS
+        [WR Export] or [WR Menus] Enabled = OFF, or EVE is installed and on (the log says so)
+    EXPORT FAILS: "the video encoder refused the game's frames"
+        Codec = H.264, or Encoder = CPU
+    BLUR EXPORT PROGRESS FAST, THEN SLOWER
+        normal with sound on: the sound pass first, then the blur video
+    EXPORT IS SLOW
+        fewer Motion Blur samples or a lower Frame Rate
+    NO RESHADE LOOK IN THE VIDEO
+        ReShade with full add-on support; ReShade On; the log's ReShade: line
+    FIRST SECOND HAS NO RESHADE LOOK
+        ReShade was still loading its effects - wait, then export again
+    NO MOTION BLUR / 30 FPS WITH GTAV UPSCALER
+        check the log for the "shared with GTAVUpscaler.asi" line and send it
+    AV1 FILE WILL NOT OPEN
+        your video editor does not read AV1 - use HEVC
+    WATERMARK STILL SHOWS THE R* LOGO
+        Stock was on when the editor opened, or it was opened from a server -
+        restart FiveM, open the editor from the main menu
+    THE LOGO DOES NOT SHOW
+        Logo = empty, or the file is not in plugins\WR Editor Fix\
+        (the log says [Export Logo] ... not found)
+
+    Still stuck?  Send WR_Editor_Fix.log and WR_Export_Settings.ini.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  b3258, b3095, b3407, b3889 on an RTX 5070 Ti: HEVC, H.264 and AV1 with
+        CQP and bitrate; the CPU encoder; Screen, 1440p, 4K; ReShade 6.8.0;
+        motion blur 4 - 64 samples, every shutter and shape; 23.976 + 59.94 fps;
+        the presets + Save Preset; motion blur with sound
+    ✅  WR Music, MB file targets, Letterbox + Speedometer in the video
+    ✅  GTAV Upscaler 1.14.1 (NR on + off): blur 8 / 8 frames on all 4 builds
+    ➖  AMD and Intel encoders; GTAV Upscaler on an AMD card; FG ON + NR

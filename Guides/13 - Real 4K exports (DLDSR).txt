@@ -1,0 +1,111 @@
+MADE BY WR | WARRAA_
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     REAL 4K EXPORTS   (DLDSR / VSR)                                        ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    WR Export can write a 4K video on any monitor. But a 4K FILE is not the
+    same as 4K DETAIL:
+
+    •  Resolution = 4K with the game at 1440p  =  UPSCALED: bigger file, the
+       same detail as 1440p.
+    •  The game RENDERING 3840x2160 + Resolution = Screen  =  REAL 4K: sharper
+       cars, readable signs, cleaner trees.
+
+    You do not need a 4K monitor. NVIDIA DLDSR (and AMD VSR) let the game render
+    4K and scale it down to your screen.
+
+    GAME + SETTING                                 VIDEO          DETAIL
+    Game 1440p, Resolution = Screen ............. 2560x1440 ..... 1440p
+    Game 1440p, Resolution = 4K ................. 3840x2160 ..... 1440p upscaled
+    Game 4K via DLDSR, Resolution = Screen ...... 3840x2160 ..... REAL 4K ✅
+
+
+════════════════════════════════════════════════════════════════════════════════
+  STEP 1   ·   TURN ON DLDSR (NVIDIA) OR VSR (AMD)
+════════════════════════════════════════════════════════════════════════════════
+
+    ── NVIDIA ────────────────────────────────────────────────────────────────
+    1.  NVIDIA Control Panel > Manage 3D settings > Global settings.
+    2.  DSR - Factors: tick  2.25x DL  (on a 1440p monitor = 3840x2160).
+        On a 1080p monitor 2.25x = 2880x1620 - tick  4.00x  (legacy) instead.
+    3.  DSR - Smoothness: 33 % is a good start (0 % = sharpest).
+    4.  Apply.
+    👉  Easiest: set your Windows desktop to 3840 x 2160 too (Settings >
+        Display > Display resolution). Borderless then picks it up by itself.
+
+    ── AMD ───────────────────────────────────────────────────────────────────
+    AMD Software > Gaming > Display > Virtual Super Resolution > On.
+    The 3840x2160 entry then shows up in Windows and in the game.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  STEP 2   ·   IN THE GAME
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Settings > Graphics > Screen Type:  Windowed Borderless  (or Fullscreen)
+    2.  Resolution:  3840 x 2160
+    3.  Frame Scaling Mode:  Off (1/1)
+    4.  MSAA as you like - at 4K, FXAA / no MSAA usually looks clean already.
+
+    👉  GTAV Upscaler (DLSS): keep mTargetResolutionScale = 1.0 (DLAA at 4K) or
+        use a DLSS quality mode for frame rate. The export still sees the
+        game's resolution.
+    👉  CoreFX: its own DLSS / FSR / XeSS works the same way - do not stack
+        another upscaler on it.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  STEP 3   ·   IN WR EXPORT
+════════════════════════════════════════════════════════════════════════════════
+
+    RESOLUTION ...... Screen  (the game's 3840x2160, no scaling)
+    CODEC ........... HEVC  (or AV1 on RTX 40 / 50) - H.264 at 4K needs a very
+                      high bitrate
+    VIDEO QUALITY ... CQP 18 - 22 for YouTube masters, or 120 - 170 Mbps
+    FRAME RATE ...... your choice (29.97 / 59.94)
+
+    The log shows it worked:
+        [WR Export] export size 3840x2160 (Resolution = Screen; ...)
+        [WR Export] video: HEVC 3840x2160 59.94 fps, constant QP 20
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  The export renders every frame at 4K: about 2 - 2.5x slower than 1440p.
+       Motion blur multiplies that again (8 samples = about 8x).
+    •  A 30 s 4K60 HEVC video at CQP 20 is roughly 300 - 600 MB.
+    •  Editing at 4K costs frame rate in the editor - not in the export (it is
+       frame-exact, not real-time). Edit at 1440p, switch to 4K for the final
+       export: the project and markers do not change.
+    •  YouTube: upload the 4K file as it is - its 4K encode looks clearly better
+       than its 1080p one.
+    •  Back to normal: set the game (and desktop) back to your monitor
+       resolution. DLDSR can stay ticked.
+
+    ── WHEN SOMETHING GOES WRONG ─────────────────────────────────────────────
+    NO 3840 x 2160 IN THE GAME LIST
+        DLDSR / VSR not ticked, or Windowed mode - use Borderless / Fullscreen,
+        or set the desktop to 3840x2160 first
+    THE VIDEO IS 2560x1440
+        the game does not render 4K - check Resolution and Frame Scaling 1/1
+    THE VIDEO IS 4K BUT SOFT
+        Resolution = 4K with the game at 1440p = upscaled. Use DLDSR + Screen.
+        Or DSR Smoothness too high.
+    EXPORT CRASHES / OUT OF VIDEO MEMORY
+        4K + 32 - 64 blur samples + heavy graphics mods is a lot. Fewer samples
+        or lower texture settings.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  WR Export writing 3840x2160 (Resolution = 4K) and the game's own size
+        (Screen) - b3258 / b3095 / b3407, RTX 5070 Ti, HEVC / AV1 CQP
+    ➖  The DLDSR / VSR setup end to end (should simply give a 3840x2160 video
+        - please report how it goes); AMD VSR; Intel graphics

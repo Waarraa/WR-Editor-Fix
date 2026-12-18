@@ -1,0 +1,98 @@
+MADE BY WR | WARRAA_
+WR EDITOR FIX - CLOSED SOURCE. (c) Warraa / WR - ALL RIGHTS RESERVED.
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR LONGER RECORDINGS                                                   ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Much longer clips. The Rockstar Editor normally records only about 17
+    seconds in busy city traffic (up to a minute on an empty road) before it
+    starts a new clip. WR Longer Recordings gives the recording more replay
+    memory: one clip holds up to about 1 min 45 s of the busiest city driving,
+    much more in quiet areas.
+
+    Default .......... on
+    Game builds ...... b3258 · b3095 · b3407 · b3889 (one method on all of them)
+    Ini .............. [Recording] RecordBlocks  (needs a FiveM restart)
+
+    👉  One of the two parts of WR Editor Fix that act WHILE YOU PLAY
+        (recording happens in game). It only sets the size of the replay memory
+        at FiveM start and the recording length once the game has started.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  HOW IT WORKS
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Nothing to do - with the shipped ini it is on. Record as always.
+    •  The recording length is set a few seconds after the game started
+       (log line:  [Longer Recordings] recording length set ).
+    •  When the memory fills, the game saves the clip and keeps recording into
+       a new one - like before, just much later.
+    •  Long clips open in the editor too - ALWAYS, with any
+       RecordBlocks - even OFF. At FiveM start WR checks your clips in
+       videos\clips and gives the replay memory room for the longest one
+       (up to 128 blocks). No long clips = no extra memory. Nothing to set.
+
+    ── RecordBlocks = Auto  picks the size from your RAM ─────────────────────
+       YOUR RAM          BLOCKS                    BUSIEST CITY TRAFFIC
+       under 8 GB ...... off (the game's size) ... ~17 s
+       8 GB ............ 64 ...................... ~45 s
+       12 GB ........... 96 ...................... ~1 min 15 s
+       16 GB or more ... 128 (~604 MB, the max) .. ~1 min 45 s
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SETTINGS   ([Recording] in WR_Editor_Fix.ini)
+════════════════════════════════════════════════════════════════════════════════
+
+    RecordBlocks = Auto ....... default - the biggest size your RAM allows
+    RecordBlocks = OFF ........ the game's own size (0 works too)
+    RecordBlocks = 30 - 128 ... your own size in 4 MB blocks (128 = ~604 MB).
+    RecordBlocks = 1 - 29 ..... the normal recording length (same as OFF).
+                                If Windows can not give that much, a smaller
+                                size is used and the log says which.
+
+    Changes need a FiveM restart.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MEMORY AND DISK
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Each block costs about 4.4 MB of RAM while the game runs
+       (128 blocks = ~604 MB).
+    •  Long clips take more disk space: about 230 - 270 MB per full
+       128-block clip.
+    •  Low on RAM or playing on a heavy server?  Use a smaller number
+       (64 / 96) or OFF.
+    •  The loading screen of a very heavy server hangs when you join
+       (seen on b3889 at 128 blocks)?  Set  RecordBlocks = 64  or  OFF ,
+       restart FiveM and join again.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    👉  Edit clips on the game build they were recorded on - on another build
+        they load slower and some clips can crash.
+    👉  Long clips + WR Automate: with a song long enough, WR Automate uses the
+        whole recording.
+    •  The log line  [Longer Recordings]  at FiveM start says how much memory
+       the recording got, and  long clips found  when it made room for a
+       long clip.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  Launches on all four builds
+    ✅  b3889: two 2-minute recordings filled the full 128 blocks, the long clip
+        opens in the editor
+    ✅  Long recordings, two long WR Exports in a row, b3407 long clips
+    ✅  b3889: RecordBlocks = 0 and a 128-block clip opened
+    ➖  Under 8 GB RAM (it stays off there)

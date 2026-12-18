@@ -1,0 +1,73 @@
+MADE BY WR | WARRAA_
+WR EDITOR FIX - CLOSED SOURCE. (c) Warraa / WR - ALL RIGHTS RESERVED.
+
+████████████████████████████████████████████████████████████████████████████████
+██                                                                            ██
+██     WR DISCORD PRESENCE                                                    ██
+██                                                                            ██
+████████████████████████████████████████████████████████████████████████████████
+
+    Show your friends you are editing. While the Rockstar Editor is open, your
+    Discord card shows that you are cooking up an edit with WR Editor Fix:
+
+        Competing in WR Editor Fix
+        [WR logo]  Cooking up a cinematic edit
+                   FiveM • Rockstar Editor
+                   WR Editor Fix by Warraa
+                   0:21
+        [ WR Editor Fix ]  [ WR YouTube ]
+
+    Settings ......... [WR Discord] Enabled = OFF  turns it off.
+                       The card is the same for everyone
+
+
+════════════════════════════════════════════════════════════════════════════════
+  WHEN IT SHOWS
+════════════════════════════════════════════════════════════════════════════════
+
+    •  ONLY while the editor is open - from the moment it is up until a few
+       seconds after you leave it.
+    •  NEVER in normal FiveM play, and never after you join a server.
+    •  It sits ABOVE FiveM's own card ("Playing FiveM - In the replay
+       editor"). In the member list your name shows "WR Editor Fix +1" - the
+       +1 is FiveM's card underneath.
+    •  The timer counts from the moment you opened the editor.
+    •  The buttons (WR Editor Fix on GitHub, WR YouTube) are for your friends -
+       Discord never shows your own buttons to you.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  GOOD TO KNOW
+════════════════════════════════════════════════════════════════════════════════
+
+    •  Discord set to Invisible hides every card, the WR one too. Online, Idle
+       and Do Not Disturb show it.
+    •  No Discord running = nothing happens. Start Discord while you edit and
+       the card shows within about 30 seconds.
+    •  It only talks to the Discord app on your own PC (the same local
+       connection games use). Nothing is sent anywhere else, and the card never
+       contains your clip or project names.
+    •  Why "Competing in" and not "Playing"?  Discord always puts FiveM's own
+       "Playing" card first, so a "Playing" card would stay hidden under it.
+    •  Do not want friends to see it?  [WR Discord] Enabled = OFF ,
+       or Discord status Invisible, or turn off
+       activity sharing (User Settings > Activity Privacy).
+
+
+════════════════════════════════════════════════════════════════════════════════
+  NOT WORKING?
+════════════════════════════════════════════════════════════════════════════════
+
+    1.  Is Discord running on the same PC, and your status not Invisible?
+    2.  Discord > User Settings > Activity Privacy: sharing must be on.
+    3.  Open the editor and wait a few seconds.
+    4.  Still nothing?  Send the  [Discord]  lines from
+        plugins\WR Editor Fix\Logs\WR_Editor_Fix.log  in a Discord ticket.
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTED
+════════════════════════════════════════════════════════════════════════════════
+
+    ✅  In game with the Discord desktop app (Windows), next to FiveM's card
+    ➖  The Discord web / store app versions
