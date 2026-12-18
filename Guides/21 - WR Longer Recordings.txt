@@ -84,6 +84,10 @@ WR EDITOR FIX - CLOSED SOURCE. (c) Warraa / WR - ALL RIGHTS RESERVED.
     •  The log line  [Longer Recordings]  at FiveM start says how much memory
        the recording got, and  long clips found  when it made room for a
        long clip.
+    ⚠️  Clips over 128 blocks do not open: v1.1.0 recorded up to 220 blocks
+        on PCs with 24 GB RAM or more, and that is too long to open safely
+        (the game would crash). The log names them at FiveM start - keep
+        those clips out of videos\clips.
 
 
 ════════════════════════════════════════════════════════════════════════════════

@@ -316,6 +316,9 @@ relaunch.
 - **The loading screen of a very heavy server can hang when you join** with WR
   Longer Recordings at 128 blocks (seen on b3889). Set `[Recording]
   RecordBlocks = 64` or `OFF`, restart FiveM and join again.
+- **Clips over 128 blocks don't open** - v1.1.0 recorded up to 220 blocks on PCs
+  with 24 GB RAM or more; v1.2.0 opens up to 128 (longer ones would crash the
+  game). The log names them at FiveM start - keep them out of `videos\clips`.
 - **The WR loading screens are tested on Windows 11.** On Windows 10, or if the
   screen looks wrong (black / white / frozen, flickering, the game minimising),
   set `LaunchScreen = OFF` and `ClipScreen = OFF` in `[Editor Loading Screen]`.

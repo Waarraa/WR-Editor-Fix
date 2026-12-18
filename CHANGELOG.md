@@ -118,6 +118,9 @@ on game builds b3889, b3258, b3095 and b3407.
 - **Long clips always open**, with any RecordBlocks setting (even OFF): WR checks
   your clips at FiveM start and gives the replay memory room for the longest
   one.
+  Clips over 128 blocks (v1.1.0 recorded up to 220 on PCs with 24 GB RAM or
+  more) are too long to open safely - the log names them, keep them out of
+  `videos\clips`.
 - **WR Automate OFF is fully off** - its page is not loaded at all.
 - **The WR header shows up much faster** (Theme = WR) - seconds instead of up to
   minutes on PCs with a lot of add-on content.
