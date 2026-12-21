@@ -4,6 +4,32 @@
 All notable changes to WR Editor Fix. Known issues of the current version are
 always listed in the README's "Known issues" section.
 
+## v1.2.1 — Hotfix: Repair crash, DLSS 5 warning
+
+A small update on top of v1.2.0, made from your tickets. Tested on b3889; the
+crash fix is also proven on the real game code of b3258, b3095 and b3407.
+
+### Fixed
+- **WR World > Repair crashed on clips with a broken add-on car** (a car whose
+  model never loaded). The safety net now also handles the game's number
+  compares on car parts that have no data, on all four game builds - and
+  Repair, WR Garage and the Tuning Montage now skip such a car completely. The
+  log names the car once.
+- **WR windows at Windows display scale 125 / 150 %** - the WR Automate Studio,
+  the Quick Menu and the other WR windows came out too big and cut off. They now
+  look the same at every Windows scale, like at 100 %.
+
+### New
+- **DLSS 5 export warning** - when DLSS 5 will not be in your video, WR says so
+  on screen, with the steps to fix it:
+  - on the **Export screen**, before you press Export - it checks your settings
+    live and turns green when it is fixed;
+  - when the **export starts**, and once more **after it is done**.
+  - For PureDark's GTAV Upscaler (DLSS 5 at Present, or DLSS 5 with upscaling
+    off) and RenoDX DLSS 5 (hook point Present). Pre-Upscale and Post-Upscale
+    are fine - they go into the video. The message itself is never in the
+    video. English for now.
+
 ## v1.2.0 — b3889, WR Automate Studio, WR Music
 
 Everything since v1.1.0, tested by the WR testers over seven tester builds (5 - 11)

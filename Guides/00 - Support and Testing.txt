@@ -102,6 +102,8 @@ MADE BY WR | WARRAA_
     RenoDX DLSS 5 (ReShade add-on) ................ yes           ✅
     QuantV ........................................ yes           ✅
     GTAV Upscaler (PureDark) 1.14.1 ............... yes           ✅  4 builds
+    DLSS 5 export warning (v1.2.1) ................ yes           ✅  GTAV Upscaler
+    Windows display scale 125 / 150 % ............. yes           ✅  b3889 (v1.2.1)
     ReShade in WR Export videos ................... yes (*3)      ✅  ReShade 6.8.0
 
     ❌  NOT SUPPORTED - remove them while you test:

@@ -3,7 +3,7 @@
 
 <h1 align="center">WR Editor Fix</h1>
 
-<p align="center"><b>Version: v1.2.0</b><br>
+<p align="center"><b>Version: v1.2.1</b><br>
 <a href="https://discord.com/invite/FKJ27bhqfJ">Discord</a> · <a href="https://www.youtube.com/@Warraa__">YouTube</a> ·
 <a href="https://www.tiktok.com/@warraa_">TikTok</a> · <a href="https://github.com/Waarraa">GitHub</a></p>
 
@@ -17,7 +17,14 @@ song), WR Blend + WR Shake, WR Garage, WR Lights, WR World, WR Matrix Freeze,
 WR Director, a free camera without limits, time + weather per marker, 27
 languages and the WR Neon editor look.
 
-**New in v1.2.0** (full list in [`CHANGELOG.md`](CHANGELOG.md)):
+**New in v1.2.1** (hotfix, full list in [`CHANGELOG.md`](CHANGELOG.md)):
+- **WR World > Repair crash fixed** - broken add-on cars are skipped by
+  Repair, WR Garage and the Tuning Montage.
+- **DLSS 5 export warning** - on screen before, during and after the export
+  when DLSS 5 will not be in your video (GTAV Upscaler + RenoDX).
+- **WR windows fit at every Windows display scale** (125 / 150 %).
+
+**Big in v1.2.0:**
 - **b3889 support** - every WR tool on The Kortz Center Heist build, next to
   b3258, b3095 and b3407.
 - **WR Automate Studio** - WR Automate in its own WR window: a timeline with your
@@ -190,7 +197,7 @@ in Notepad.
 | [20 - WR Discord Presence](Guides/20%20-%20WR%20Discord%20Presence.txt) | your Discord card while you edit |
 | [21 - WR Longer Recordings](Guides/21%20-%20WR%20Longer%20Recordings.txt) | longer clips (up to ~1 min 45 s in busy traffic), memory, turning it off |
 
-## Features (v1.2.0)
+## Features (v1.2.1)
 
 All WR tools run on game builds b3889, b3258, b3095 and b3407 and only inside
 the Rockstar Editor.
@@ -209,6 +216,8 @@ the Rockstar Editor.
   unknown ropes, a second export of the same clip, server clips that loaded
   forever.
 - A safety net catches the rest of this crash family while the editor is open.
+- WR World Repair, WR Garage and the Tuning Montage skip a car whose model
+  never loaded (a broken add-on car) instead of crashing on it.
 - A prevented crash may make a custom prop look missing in the editor
   **preview only** - recorded clips and exports are unaffected.
 
@@ -221,6 +230,8 @@ the Rockstar Editor.
   / Stock / Off) and **your own logo** on the video.
 - **WR Music** (your song in the video, in sync), **file size targets** (10 -
   500 MB), WR Letterbox + WR Speedometer burnt in.
+- **DLSS 5 warning** on screen when DLSS 5 will not be in the video (GTAV
+  Upscaler at Present / upscaling off, RenoDX hook point Present).
 
 **WR Automate Studio** - the editor builds the camera edit for you (Guide 02)
 - Its own WR window: Shots / Camera / Story / Timeline / Music / Beat FX /
@@ -324,9 +335,9 @@ relaunch.
   set `LaunchScreen = OFF` and `ClipScreen = OFF` in `[Editor Loading Screen]`.
 - **Languages:** popups and the bottom-right buttons stay English in Greek,
   Chinese, Japanese, Korean, Thai, Hindi, Bengali, Arabic and Urdu - they use the
-  game's own font, which doesn't have those letters. The WR Quick Menu page and
-  WR Buddy's lines are English for now, a few newer WR Automate Studio texts
-  too.
+  game's own font, which doesn't have those letters. The WR Quick Menu page,
+  WR Buddy's lines and the DLSS 5 export warning are English for now, a few
+  newer WR Automate Studio texts too.
 - **WR Export is tested on NVIDIA** and the CPU encoder; AMD and Intel encoders
   use the same Windows path but aren't tested yet.
 - **On very heavy servers, editing a clip and then exporting in the same session

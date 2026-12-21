@@ -112,6 +112,9 @@ MADE BY WR | WARRAA_
     fell off in the recording (hood, doors, bumpers) stay off - the clip itself
     has them missing.  Guide 17.
 
+    A car whose model never loaded (a broken add-on car of a server) is left
+    alone by WR Garage and the Tuning Montage - the log says so once (v1.2.1).
+
 
 ════════════════════════════════════════════════════════════════════════════════
   GOOD TO KNOW

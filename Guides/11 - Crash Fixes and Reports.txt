@@ -32,6 +32,15 @@ MADE BY WR | WARRAA_
     game's clean-up walking a list that was never set up (yankee-alpha-may),
     a freeze when a car part list looped on itself, and the NVE export freeze.
 
+    NEW IN v1.2.1
+        •  WR World > Repair on a clip with a broken add-on car (a car whose
+           model never loaded) no longer crashes. The safety net now also
+           steps over the game's number compares on car parts that have no
+           data (all 4 game builds), and Repair, WR Garage and the Tuning
+           Montage leave such a car alone. The log says once:
+           "Repair: skipped a car (model 0x...) - its model data is not
+           loaded" (or the same from [Garage]). (hawaii-victor-ack)
+
     NEW IN v1.2.0
         •  Clips from a server with add-on cars, opened from the main menu,
            no longer load forever (a missing skeleton made a loop). The log
@@ -224,3 +233,8 @@ MADE BY WR | WARRAA_
         server fire hose clip, and one server clip with 5000+ add-on files
         exported 3 times in one FiveM start (b3258)
     ➖  Every v1.2.0 fix on every reporter's own server clip
+    ✅  v1.2.1: the Repair crash spots on the real game code of all 4 builds
+        (offline: they crashed in v1.2.0, now the game's own exit), every
+        number compare in the 4 game builds read right, Repair on a normal
+        clip (b3889)
+    ➖  v1.2.1 on the reporter's own broken add-on car

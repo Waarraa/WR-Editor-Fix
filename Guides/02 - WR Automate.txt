@@ -39,6 +39,8 @@ WR EDITOR FIX - CLOSED SOURCE. (c) Warraa / WR - ALL RIGHTS RESERVED.
         replace them, or turn on  Keep My Markers .
     👉  Esc = close.  The Studio speaks the language you picked in
         WR Options > WR Editor Look > Language.
+    👉  It fits at every Windows display scale (100 / 125 / 150 %) since
+        v1.2.1 - the same for the Quick Menu and every other WR window.
 
 
 ════════════════════════════════════════════════════════════════════════════════

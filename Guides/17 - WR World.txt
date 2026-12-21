@@ -38,6 +38,8 @@ MADE BY WR | WARRAA_
                       Repaired = the game's own full repair on every car (dents,
                       scratches, windows, lights). Enter on Repaired = repair
                       again. Parts that broke off in the recording stay off.
+                      A car whose model never loaded (a broken add-on car) is
+                      skipped - the log names it once (v1.2.1).
 
     EMPTY CITY ...... Off / On
                       On = every other car and person disappears. Only the

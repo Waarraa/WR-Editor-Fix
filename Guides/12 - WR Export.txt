@@ -28,6 +28,8 @@ MADE BY WR | WARRAA_
                        again at EVERY export start - and the WR EXPORT rows in
                        the editor's Export screen, which save straight into it
     Upscaler ......... works next to GTAV Upscaler 1.14.x (see below)
+    DLSS 5 ........... a warning on screen when it will not be in the video
+                       (v1.2.1, see DLSS 5 WARNING)
 
 
 ════════════════════════════════════════════════════════════════════════════════
@@ -217,6 +219,37 @@ MADE BY WR | WARRAA_
 
 
 ════════════════════════════════════════════════════════════════════════════════
+  DLSS 5 WARNING   (new in v1.2.1)
+════════════════════════════════════════════════════════════════════════════════
+
+    DLSS 5 only lands in the video when it runs INSIDE the game frame. At
+    Present it is drawn only on your screen, after the frame is done - WR
+    Export never gets it. WR checks your DLSS 5 settings (their files only) and
+    shows a warning card at the top of the screen, with the steps to fix it:
+
+    •  On the Export screen, before you press Export. The card stays while
+       the problem is there and checks your settings every second - fix it
+       in the upscaler / ReShade menu and it turns green ("Fixed").
+    •  When the export starts (30 s), and once more after it is done (30 s)
+       if the problem is still there.
+    •  The card is never in the video. English for now.
+
+    What it warns about:
+        GTAV Upscaler ... a DLSS NR pass at Execute Point Present
+                          Fix: End > DLSS NR > Execute Point Post-Upscale,
+                          keep Upscaling on (Pre-Upscale works too)
+        GTAV Upscaler ... DLSS 5 on but Upscaling OFF = a broken picture
+                          Fix: Upscaling (DLSS / DLAA) on, or DLSS 5 off
+        RenoDX DLSS 5 ... Hook point Present
+                          Fix: ReShade > DLSS 5 Neural Rendering >
+                          Hook point After Upscaling
+
+    Tested: ✅ GTAV Upscaler 1.14.1 (b3889: Present, Pre-Upscale,
+    Post-Upscale - Pre and Post really are in the video, Present is not).
+    ➖ RenoDX DLSS 5: tested on its settings file only.
+
+
+════════════════════════════════════════════════════════════════════════════════
   EXPORT WATERMARK   (in WR_Editor_Fix.ini)
 ════════════════════════════════════════════════════════════════════════════════
 
@@ -278,6 +311,12 @@ MADE BY WR | WARRAA_
         ReShade with full add-on support; ReShade On; the log's ReShade: line
     FIRST SECOND HAS NO RESHADE LOOK
         ReShade was still loading its effects - wait, then export again
+    NO DLSS 5 IN THE VIDEO
+        DLSS 5 runs at Present - see DLSS 5 WARNING (Post-Upscale in the
+        GTAV Upscaler, Hook point After Upscaling in RenoDX DLSS 5)
+    "AN UNKNOWN ERROR OCCURRED WHILE ATTEMPTING TO EXPORT YOUR VIDEO"
+        often a full drive: free space on the drive of your export folder
+        ([Video] OutputFolder, default Videos\WR Exports) and export again
     NO MOTION BLUR / 30 FPS WITH GTAV UPSCALER
         check the log for the "shared with GTAVUpscaler.asi" line and send it
     AV1 FILE WILL NOT OPEN
@@ -302,4 +341,6 @@ MADE BY WR | WARRAA_
         the presets + Save Preset; motion blur with sound
     ✅  WR Music, MB file targets, Letterbox + Speedometer in the video
     ✅  GTAV Upscaler 1.14.1 (NR on + off): blur 8 / 8 frames on all 4 builds
+    ✅  v1.2.1 DLSS 5 warning: GTAV Upscaler Present / Pre / Post-Upscale on
+        b3889 (Export screen, export start, after the export)
     ➖  AMD and Intel encoders; GTAV Upscaler on an AMD card; FG ON + NR
